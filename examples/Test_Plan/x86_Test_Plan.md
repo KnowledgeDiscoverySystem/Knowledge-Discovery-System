@@ -154,7 +154,7 @@
 
 	Below is the complete test suite.
 
-**TC‑1 — Mode Dispatch: Skip Mode (FR‑1)**
+**TC‑1 — Mode Dispatch: Direct Line Draw (FR‑1)**
 	Initial State:  
 	d063a2 = 0x02
 
@@ -163,11 +163,12 @@
 
 	Expected Result:
 
-	No calls to s9()
+	s9() is called exactly once, using the current, unmodified
+	d06035/d06037/d06039/d0603b (a single line drawn from h1,v1 to h2,v2)
 
-	No framebuffer writes
+	Framebuffer updated via s9()'s pixel writes (through s7)
 
-	No coordinate changes
+	No coordinate changes prior to the call
 
 **TC‑2 — Mode Dispatch: Fast‑Path (FR‑1)**
 	Initial State:  

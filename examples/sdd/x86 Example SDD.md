@@ -72,6 +72,9 @@
 
 	Code
 	if d063a2 == 0x02:
+	    s9()   // direct line draw using the current (unmodified)
+	           // d06035/d06037/d06039/d0603b -- a single line from
+	           // h1,v1 to h2,v2 with no coordinate manipulation
 	    return
 
 	if d063a2 == 0x00:
@@ -211,7 +214,7 @@
 	Code
 
 	s8()
-	 ├─ (mode 0x02) → return
+	 ├─ (mode 0x02) → s9() (single direct line draw, current coordinates)
 	 ├─ (mode 0x00) → b067e1()
 	 └─ else:
 	      ├─ s9() pass 1
