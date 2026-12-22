@@ -64,6 +64,24 @@ Readers are encouraged to inspect the artifact and evaluate the results for them
 
 ---
 
+# Language-Agnostic by Design
+
+KDS has never been an assembly-language tool that happens to work.
+
+It is a reconstruction and optimization engine — alias consolidation, hierarchy layout, traceability generation, pagination — with a source-language parser plugged in at the front.
+
+ARM64 assembly was the first frontend built. It is not the only one possible.
+
+This repository now also publishes a second, independently generated artifact: a **74-page Data Flow Diagram** reconstructed directly from a real Qt/C++ desktop application, produced by a new C++ frontend (UniversalCppParser, built on Clang/libTooling) feeding the identical backend engine that produced the 3,883-page ARM64 model.
+
+Same alias consolidation. Same Level-0 promotion of external interfaces. Same hyperlinked navigation. A different source language in, and the same kind of model out.
+
+If anything, a high-level language is the easier case, not the harder one. Assembly carries none of its own structure — function boundaries, types, scopes, and names must all be reconstructed from raw instructions before any modeling can begin. A language like C++ already expresses most of that structure directly in the source, so a frontend for it has less to recover before the same backend takes over.
+
+This is published as direct evidence, not a roadmap claim: see `CPP Case Model example` in this repository.
+
+---
+
 # Why This Matters
 
 The challenge has never been creating documentation once.
@@ -233,6 +251,8 @@ Engineering artifacts remain useful only so long as they remain connected to rea
 - Critical Systems Engineering
 - Legacy Code Analysis
 - Engineering Knowledge Management
+- Multi-Language Reconstruction
+- Language-Agnostic Modeling
 
 ---
 
