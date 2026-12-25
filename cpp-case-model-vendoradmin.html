@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>C++ CASE Model of VendorAdmin: A Second Source Language for the Universal CASE Modeler | Knowledge Discovery System</title>
+  <meta name="description" content="A complete, hyperlinked data flow model of the Qt/C++ VendorAdmin application, reconstructed by the Knowledge Discovery System from C++ source using the same optimizer and CASE migration backend as the ARM64 assembly model.">
+  <link rel="canonical" href="https://knowledgediscoverysystem.github.io/Knowledge-Discovery-System/cpp-case-model-vendoradmin.html">
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, sans-serif; max-width: 800px; margin: 2.5rem auto; padding: 0 1rem; line-height: 1.65; color: #222; }
+    h1 { font-size: 1.9rem; line-height: 1.25; }
+    h2 { margin-top: 2.2rem; border-bottom: 1px solid #ddd; padding-bottom: .3rem; }
+    a { color: #0b5cad; }
+    nav { margin: 1rem 0 2rem; padding: .75rem 1rem; background: #f0f5fb; border-radius: 6px; }
+    nav a { margin-right: 1rem; white-space: nowrap; }
+    .start { display: inline-block; padding: .6rem 1rem; background: #0b5cad; color: #fff; border-radius: 6px; text-decoration: none; }
+    .flow { display: flex; flex-direction: column; align-items: stretch; gap: .35rem; margin: 1rem 0; }
+    .flow div { border: 1px solid #b9c9dd; background: #f7faff; border-radius: 6px; padding: .5rem .8rem; }
+    .flow .arrow { border: 0; background: none; text-align: center; padding: 0; color: #667; }
+    .flow .src { display: flex; flex-wrap: wrap; gap: .5rem; border: 0; background: none; padding: 0; }
+    .flow .src span { flex: 1 1 200px; border: 1px solid #b9c9dd; background: #fff; border-radius: 6px; padding: .5rem .8rem; }
+    .flow .core { background: #e8f1fb; border-color: #0b5cad; font-weight: 600; }
+    table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+    th, td { border: 1px solid #ddd; padding: .45rem .7rem; text-align: left; }
+    th { background: #f5f5f5; }
+    footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #ddd; color: #555; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="dfd-arm64-vendoradmin.html">ARM64 DFD</a>
+    <a href="cpp-case-model-vendoradmin.html">C++ CASE model</a>
+    <a href="services.html">Services</a>
+    <a href="supported-architectures.html">Supported architectures</a>
+    <a href="https://github.com/KnowledgeDiscoverySystem/Knowledge-Discovery-System">Source repository</a>
+  </nav>
+
+  <h1>C++ CASE Model of VendorAdmin: A Second Source Language for the Universal CASE Modeler</h1>
+  <p>KDS is not an assembly parser, and it is not a C++ tool. It is a Universal CASE Modeler: a common modeling engine that takes knowledge from a variety of sources and generates a CASE model of it. This page documents a second, working proof: a complete data flow model of a real Qt/C++ desktop application, produced from C++ source by the same engine that produced the 3,883-page ARM64 assembly model.</p>
+  <p><a class="start" href="CPP%20Case%20Model%20example/Page_1.pdf">Open the model (Page 1, PDF)</a></p>
+
+  <h2>One modeling engine, many sources</h2>
+  <p>Each source type has its own front-end. Every front-end emits the same intermediate call-graph format, and everything after that point is shared.</p>
+  <div class="flow">
+    <div class="src">
+      <span><strong>ARM64 assembly</strong><br>UniversalASMParser</span>
+      <span><strong>C++ source</strong><br>UniversalCppParser (Clang/libTooling)</span>
+      <span><strong>Natural-language documents</strong><br>document reader input</span>
+    </div>
+    <div class="arrow">&#9660;</div>
+    <div>Common intermediate call-graph format</div>
+    <div class="arrow">&#9660;</div>
+    <div class="core">Case Structural Determination Tool (the optimizer)<br><span style="font-weight:400">resolves aliases, consolidates duplicate call sites, lays out the hierarchy</span></div>
+    <div class="arrow">&#9660;</div>
+    <div class="core">Case Migration backend<br><span style="font-weight:400">Level-0 promotion of external interfaces, pagination, hyperlinked navigation</span></div>
+    <div class="arrow">&#9660;</div>
+    <div>Hyperlinked CASE model</div>
+  </div>
+  <p>Published models so far cover two source types: ARM64 assembly and C++ source. Natural-language document input is part of the design of the modeler, and no published example covers it yet. In keeping with the project's rule of evidence over claims, this page describes it as a capability and does not present it as a demonstrated result.</p>
+
+  <h2>What this example shows</h2>
+  <p>Every other model published in the repository, including the <a href="dfd-arm64-vendoradmin.html">ARM64 DFD</a>, was reconstructed from assembly. This model was reconstructed from modern C++ (Qt widgets, JSON, networking, and third-party libraries such as bcrypt), parsed directly from source rather than disassembled.</p>
+  <p>The backend, which resolves aliases, consolidates duplicate call sites and lays out the final hierarchy, is the same engine used for the ARM64 model. The only new component is the front-end: a source-language parser that walks a C++ translation unit and emits the call-graph format the backend already consumes. Consolidation, Level-0 promotion of external interfaces, pagination and hyperlinked navigation are unchanged.</p>
+  <p>This is a second, working front-end, pointed at a real codebase and producing a real model through the same pipeline. It is not a claim that KDS could support other languages.</p>
+
+  <h2>What is modeled</h2>
+  <p>VendorAdmin is a Qt-based desktop admin application. The model covers its login and password-change flows, JSON-backed configuration and job-ticket data, a message and mailbox viewer, file-system and network operations, and the usual Qt widget and dialog machinery.</p>
+
+  <h2>Statistics</h2>
+  <table>
+    <tr><th>Source</th><td>VendorAdmin, a Qt/C++ desktop application</td></tr>
+    <tr><th>Entities extracted</th><td>812 total</td></tr>
+    <tr><th>Processes</th><td>115</td></tr>
+    <tr><th>Datastores</th><td>517</td></tr>
+    <tr><th>External interfaces</th><td>180 (Qt, STL and third-party library calls, surfaced at Level 0)</td></tr>
+    <tr><th>Pages</th><td>74</td></tr>
+    <tr><th>Front-end</th><td>UniversalCppParser, Clang/libTooling based</td></tr>
+    <tr><th>Backend</th><td>Case Structural Determination Tool (optimizer) and Case Migration, shared with the ARM64 model</td></tr>
+  </table>
+
+  <h2>How to navigate it</h2>
+  <ol>
+    <li>Download the PDFs from the <a href="https://github.com/KnowledgeDiscoverySystem/Knowledge-Discovery-System/tree/main/CPP%20Case%20Model%20example">CPP Case Model example folder</a> into one folder on your computer, keeping the original file names (<code>Page_1.pdf</code> to <code>Page_74.pdf</code>).</li>
+    <li>Open <code>Page_1.pdf</code> with <strong>Adobe Acrobat</strong>. The links between pages are intended for Acrobat, and other viewers, including a web browser's built-in viewer, may not follow them.</li>
+    <li>Follow the links through the hierarchy, and use Acrobat's Back command to return to the previous page.</li>
+  </ol>
+
+  <p>Back to the <a href="index.html">Knowledge Discovery System overview</a>, or see the <a href="dfd-arm64-vendoradmin.html">ARM64 data flow diagram</a>.</p>
+
+  <footer>Knowledge Discovery System</footer>
+</body>
+</html>
