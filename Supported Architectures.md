@@ -40,6 +40,10 @@ Data Flow Diagram of about 3,880 pages published in this repository
 
 Each has its own knowledge base, and the same KDS engine reads them all. We have run extensive testing, though its depth varies by processor.
 
+### x86
+
+x86-64
+
 ### Arm
 
 AArch32

@@ -88,7 +88,7 @@ This is published as direct evidence, not a roadmap claim: see `CPP Case Model e
 
 We have run extensive testing, though its depth varies by processor.
 
-- **x86:** 80386, 80486, IBM PC
+- **x86:** x86-64, 80386, 80486, IBM PC
 - **Arm:** AArch32, ARM64
 - **32/64-bit RISC and others:** MIPS, PowerPC, RISC-V, SPARC, LoongArch, SuperH, Alpha, PA-RISC, IA-64, ARC, Xtensa, TriCore, V850, RX, M32R, NDS32, AVR32, Lanai, i860, i960, Fujitsu FR
 - **Motorola family and relatives:** 68000, 6809, HC12, HC16, HCS08, HD6301
