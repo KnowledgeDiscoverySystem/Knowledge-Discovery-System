@@ -82,6 +82,26 @@ This is published as direct evidence, not a roadmap claim: see `CPP Case Model e
 
 ---
 
+# Processor Support
+
+**One engine covers all of the processors below.** Each processor has its own knowledge base describing its instructions, registers and flags, and the same KDS engine reads them all.
+
+We have run extensive testing, though its depth varies by processor.
+
+- **x86:** 80386, 80486, IBM PC
+- **Arm:** AArch32, ARM64
+- **32/64-bit RISC and others:** MIPS, PowerPC, RISC-V, SPARC, LoongArch, SuperH, Alpha, PA-RISC, IA-64, ARC, Xtensa, TriCore, V850, RX, M32R, NDS32, AVR32, Lanai, i860, i960, Fujitsu FR
+- **Motorola family and relatives:** 68000, 6809, HC12, HC16, HCS08, HD6301
+- **6502 family:** 6502, 65816, M740, SPC700
+- **Zilog family and relatives:** Z80, Z380, Z8, Z8002, SM83
+- **8-bit microcontrollers:** 8048, 8085, 80C51, PIC, AVR, ST6, ST7, STM8, SAM8, M8C, C39, KR1878
+- **Other microcontrollers and minicomputers:** 80196, 78K0, 78K0S, RL78, H8/300, H8/500, ST9, ST20, MSP430, PDP-11, CP1600, CR16, C166, M16, M16C, M7900, XA, MN102, MN103, F2MC-8L, F2MC-16, TLCS-90, TLCS-900
+- **DSPs:** TMS320C1x, C2x, C3x, C5x, C54x, C55x, C6x, DSP56000, OakDSP, Hexagon
+- **Virtual machines and bytecode:** JVM, Dalvik, .NET CIL, WebAssembly, EFI Byte Code, BPF
+- **Mainframe and military:** IBM System/370, plus continued support for several legacy military processors
+
+---
+
 # Why This Matters
 
 The challenge has never been creating documentation once.

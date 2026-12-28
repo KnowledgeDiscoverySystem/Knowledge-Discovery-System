@@ -30,88 +30,56 @@ Base‑displacement addressing, USING conventions, and structured business logic
 
 Demonstrates KDS capability for large‑scale legacy enterprise systems
 
-Publicly Supported Architectures (No Artifacts Published)
+## ARM64
 
-These architectures are fully supported by KDS, but no public examples are provided. They are safe, non‑sensitive, and widely known.
+64-bit Arm architecture
 
-8‑bit and 16‑bit Legacy Architectures
+Data Flow Diagram of about 3,880 pages published in this repository
 
-Zilog Z80
+## Publicly Supported Architectures (No Artifacts Published)
 
-MOS 6502
+Each has its own knowledge base, and the same KDS engine reads them all. We have run extensive testing, though its depth varies by processor.
 
-Motorola 6800/6809
+### Arm
 
-Intel 8080/8085
+AArch32
 
-RCA 1802
+### 32/64-bit RISC and others
 
-PDP‑11
+MIPS, PowerPC, RISC-V, SPARC, LoongArch, SuperH, Alpha, PA-RISC, IA-64, ARC, Xtensa, TriCore, V850, RX, M32R, NDS32, AVR32, Lanai, i860, i960, Fujitsu FR
 
-Modern RISC and CISC Architectures
+### Motorola family and relatives
 
-ARM (32‑bit and 64‑bit)
+68000, 6809, HC12, HC16, HCS08, HD6301
 
-PowerPC
+### 6502 family
 
-SPARC
+6502, 65816, M740, SPC700
 
-MIPS
+### Zilog family and relatives
 
-x86‑64 extensions
+Z80, Z380, Z8, Z8002, SM83
 
-Contemporary Microcontrollers and SoCs
+### 8-bit microcontrollers
 
-ARM Cortex‑M series
+8048, 8085, PIC, AVR, ST6, ST7, STM8, SAM8, M8C, C39, KR1878
 
-PIC microcontrollers
+### Other microcontrollers and minicomputers
 
-AVR microcontrollers
+80196, 78K0, 78K0S, RL78, H8/300, H8/500, ST9, ST20, MSP430, PDP-11, CP1600, CR16, C166, M16, M16C, M7900, XA, MN102, MN103, F2MC-8L, F2MC-16, TLCS-90, TLCS-900
 
-RISC‑V implementations
+### DSPs
 
-Privately Supported Architectures (Sensitive Domains)
+TMS320C1x, C2x, C3x, C5x, C54x, C55x, C6x, DSP56000, OakDSP, Hexagon
 
-These architectures are supported by KDS but are not represented in the public repository due to sensitivity, export‑control considerations, or domain‑specific confidentiality.
+### Virtual machines and bytecode
 
-Aerospace and Defense‑Related Architectures
+JVM, Dalvik, .NET CIL, WebAssembly, EFI Byte Code, BPF
 
-MIL‑STD‑1750A
+## Privately Supported Architectures (Sensitive Domains)
 
-CX2 and related mission‑critical processors
+Continued support for several legacy military processors.
 
-Custom avionics and guidance‑system silicon
+## Universal Architecture Support
 
-Specialized Industrial and Medical Architectures
-
-Proprietary controllers used in regulated environments
-
-Custom ASICs and FPGA‑based soft‑cores
-
-KDS can model these architectures with the same deterministic methodology, but artifacts are intentionally withheld.
-
-Universal Architecture Support
-
-KDS is not limited to the architectures listed above. Its methodology supports:
-
-Any instruction set with defined semantics
-
-Any processor capable of moving data and making decisions
-
-Any legacy or modern computing substrate, including custom or obscure designs
-
-This universality is achieved through modular Knowledge Bases that define the vocabulary of each architecture, allowing KDS to reconstruct logic consistently across:
-
-8‑bit microcontrollers
-
-16‑bit and 32‑bit embedded systems
-
-64‑bit modern processors
-
-Mainframes and minicomputers
-
-Custom or domain‑specific architectures
-
-Summary
-
-The architectures listed here represent only a subset of what KDS can support. Its true capability lies in its architecture‑agnostic design, enabling deterministic logic reconstruction across virtually all processors—from early microcontrollers to modern multi‑core systems and specialized mission‑critical hardware.
+Support for other instruction sets can be added with new knowledge bases.

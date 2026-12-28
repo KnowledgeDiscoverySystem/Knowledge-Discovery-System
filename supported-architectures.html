@@ -53,71 +53,47 @@
     <li>Demonstrates KDS capability for large-scale legacy enterprise systems</li>
   </ul>
 
+  <h3>ARM64</h3>
+  <ul>
+    <li>64-bit Arm architecture</li>
+    <li><a href="dfd-arm64-vendoradmin.html">Data Flow Diagram of about 3,880 pages</a> published</li>
+  </ul>
+
   <h2>Publicly Supported Architectures (No Artifacts Published)</h2>
-  <p>These architectures are fully supported by KDS, but no public examples are provided. They are safe, non-sensitive, and widely known.</p>
+  <p>Each has its own knowledge base, and the same KDS engine reads them all. We have run extensive testing, though its depth varies by processor.</p>
 
-  <h3>8-bit and 16-bit Legacy Architectures</h3>
-  <ul>
-    <li>Zilog Z80</li>
-    <li>MOS 6502</li>
-    <li>Motorola 6800/6809</li>
-    <li>Intel 8080/8085</li>
-    <li>RCA 1802</li>
-    <li>PDP-11</li>
-  </ul>
+  <h3>Arm</h3>
+  <p>AArch32</p>
 
-  <h3>Modern RISC and CISC Architectures</h3>
-  <ul>
-    <li>ARM (32-bit and 64-bit)</li>
-    <li>PowerPC</li>
-    <li>SPARC</li>
-    <li>MIPS</li>
-    <li>x86-64 extensions</li>
-  </ul>
+  <h3>32/64-bit RISC and others</h3>
+  <p>MIPS, PowerPC, RISC-V, SPARC, LoongArch, SuperH, Alpha, PA-RISC, IA-64, ARC, Xtensa, TriCore, V850, RX, M32R, NDS32, AVR32, Lanai, i860, i960, Fujitsu FR</p>
 
-  <h3>Contemporary Microcontrollers and SoCs</h3>
-  <ul>
-    <li>ARM Cortex-M series</li>
-    <li>PIC microcontrollers</li>
-    <li>AVR microcontrollers</li>
-    <li>RISC-V implementations</li>
-  </ul>
+  <h3>Motorola family and relatives</h3>
+  <p>68000, 6809, HC12, HC16, HCS08, HD6301</p>
+
+  <h3>6502 family</h3>
+  <p>6502, 65816, M740, SPC700</p>
+
+  <h3>Zilog family and relatives</h3>
+  <p>Z80, Z380, Z8, Z8002, SM83</p>
+
+  <h3>8-bit microcontrollers</h3>
+  <p>8048, 8085, PIC, AVR, ST6, ST7, STM8, SAM8, M8C, C39, KR1878</p>
+
+  <h3>Other microcontrollers and minicomputers</h3>
+  <p>80196, 78K0, 78K0S, RL78, H8/300, H8/500, ST9, ST20, MSP430, PDP-11, CP1600, CR16, C166, M16, M16C, M7900, XA, MN102, MN103, F2MC-8L, F2MC-16, TLCS-90, TLCS-900</p>
+
+  <h3>DSPs</h3>
+  <p>TMS320C1x, C2x, C3x, C5x, C54x, C55x, C6x, DSP56000, OakDSP, Hexagon</p>
+
+  <h3>Virtual machines and bytecode</h3>
+  <p>JVM, Dalvik, .NET CIL, WebAssembly, EFI Byte Code, BPF</p>
 
   <h2>Privately Supported Architectures (Sensitive Domains)</h2>
-  <p>These architectures are supported by KDS but are not represented in the public repository due to sensitivity, export-control considerations, or domain-specific confidentiality.</p>
-
-  <h3>Aerospace and Defense-Related Architectures</h3>
-  <ul>
-    <li>MIL-STD-1750A</li>
-    <li>CX2 and related mission-critical processors</li>
-    <li>Custom avionics and guidance-system silicon</li>
-  </ul>
-
-  <h3>Specialized Industrial and Medical Architectures</h3>
-  <ul>
-    <li>Proprietary controllers used in regulated environments</li>
-    <li>Custom ASICs and FPGA-based soft-cores</li>
-  </ul>
-  <p>KDS can model these architectures with the same deterministic methodology, but artifacts are intentionally withheld.</p>
+  <p>Continued support for several legacy military processors.</p>
 
   <h2>Universal Architecture Support</h2>
-  <p>KDS is not limited to the architectures listed above. Its methodology supports:</p>
-  <ul>
-    <li>Any instruction set with defined semantics</li>
-    <li>Any processor capable of moving data and making decisions</li>
-    <li>Any legacy or modern computing substrate, including custom or obscure designs</li>
-  </ul>
-  <p>This universality is achieved through modular Knowledge Bases that define the vocabulary of each architecture, allowing KDS to reconstruct logic consistently across:</p>
-  <ul>
-    <li>8-bit microcontrollers</li>
-    <li>16-bit and 32-bit embedded systems</li>
-    <li>64-bit modern processors</li>
-    <li>Mainframes and minicomputers</li>
-    <li>Custom or domain-specific architectures</li>
-  </ul>
-
-  <h2>Summary</h2>
-  <p>The architectures listed here represent only a subset of what KDS can support. Its true capability lies in its architecture-agnostic design, enabling deterministic logic reconstruction across virtually all processors, from early microcontrollers to modern multi-core systems and specialized mission-critical hardware.</p>
+  <p>Support for other instruction sets can be added with new knowledge bases.</p>
 
   <footer>Knowledge Discovery System</footer>
 </body>
