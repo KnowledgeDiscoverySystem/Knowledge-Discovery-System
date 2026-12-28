@@ -360,7 +360,8 @@ Readers are encouraged to inspect the published artifacts and draw their own con
 
 If you are responsible for understanding, modernizing, certifying, securing, or sustaining a legacy software system, I would be interested in discussing your use case.
 
-**Steve Whiseant**
+**Steve Whiseant**  
+Email: [Steve.whiseant@gmail.com](mailto:Steve.whiseant@gmail.com)
 
 Knowledge Discovery System
 

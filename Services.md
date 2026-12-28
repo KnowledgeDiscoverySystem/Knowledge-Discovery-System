@@ -100,7 +100,7 @@ If your system is undocumented, partially documented, or too risky to modify, KD
 
 ## Contact
 
-To discuss an engagement or request a private briefing, please reach out through your preferred secure channel.
+To discuss an engagement or request a private briefing, please email Steve Whiseant at [Steve.whiseant@gmail.com](mailto:Steve.whiseant@gmail.com).
 
 KDS operates globally and supports classified and unclassified environments.
 
