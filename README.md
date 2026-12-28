@@ -102,6 +102,14 @@ We have run extensive testing, though its depth varies by processor.
 
 ---
 
+## Flowcharts for Every Supported Processor
+
+KDS flowcharting works with all of the assembly language variants listed above, from x86-64 and ARM64 to 8-bit microcontrollers, DSPs and virtual machine bytecode, and has been tested on all of them.
+
+The flowcharter is processor-agnostic. It reads the same processor knowledge base as the KDS parser, including which instructions are conditional or unconditional branches. One flowcharting engine therefore serves every processor, with no separate version for each.
+
+----
+
 # Why This Matters
 
 The challenge has never been creating documentation once.
