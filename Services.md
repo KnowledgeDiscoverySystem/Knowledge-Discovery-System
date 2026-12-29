@@ -60,8 +60,6 @@ This repository contains the conceptual, philosophical, and methodological found
 
 **CFP_Abstract.md** – The conference-ready abstract introducing the KDS paradigm.
 
-**examples/** – Fictional but representative artifacts demonstrating output structure.
-
 **LICENSE.md** – A proprietary license protecting all intellectual property.
 
 These documents exist to inform, not to enable replication.
