@@ -56,7 +56,9 @@ KDS now works from a program's binary image as well as from assembly source.
 
 **Where it stands:** this is early verification. The regression test shows that results stay the same from one change to the next. Many new processors have been tested only on synthetic samples, and verification on real firmware, including data flow results, continues.
 
-**Next:** real-world case studies, and software support documentation generated from the model.
+**Documentation:** 2D Diagrammer, the KDS CASE tool, generates software support documentation from the CASE model.
+
+**Next:** real-world case studies starting from binary firmware.
 
 If you have legacy software or firmware you are authorized to analyze and would like to try this on it, see [Contact](#contact).
 
