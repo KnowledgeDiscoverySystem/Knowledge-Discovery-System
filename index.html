@@ -57,6 +57,15 @@
   <p><strong>The objective is not documentation generation.</strong></p>
   <p><strong>The objective is maintaining engineering truth.</strong></p>
 
+  <h2>Update, December 2026: Starting from Binary</h2>
+  <p>KDS now works from a program's binary image as well as from assembly source: binary, disassembly, parsed model, then flowcharts and data flow diagrams.</p>
+  <ul>
+    <li><strong>237 processors</strong> are supported by the parser and flowcharter.</li>
+    <li><strong>234</strong> of them are also supported by the new disassembler (raw binary, Intel HEX and Motorola S-record).</li>
+    <li>An automated regression test covers the full chain for those 234 and passes on macOS and Linux.</li>
+  </ul>
+  <p>This is early verification. Many new processors have been tested only on synthetic samples, and verification on real firmware, including data flow results, continues. See <a href="supported-architectures.html">Supported Architectures</a>.</p>
+
   <h2>Evidence First</h2>
   <p>The most significant artifact currently published in this repository is a generated Data Flow Diagram (DFD) consisting of approximately <strong>3,883 pages</strong>.</p>
   <p>This is not a conceptual example. It is an actual engineering artifact generated from analysis of a real software system.</p>

@@ -42,6 +42,26 @@ Rather than treating architecture, requirements, documentation, traceability, an
 
 ---
 
+# Update, December 2026: Starting from Binary
+
+KDS now works from a program's binary image as well as from assembly source.
+
+**Binary → disassembly → parsed model → flowcharts and data flow diagrams**
+
+- **237 processors** supported by the parser and flowcharter
+- **234** of them also supported by the new disassembler (raw binary, Intel HEX and Motorola S-record)
+- An automated regression test covers the full chain for those 234 and passes on macOS and Linux
+
+**Newly added processors include:** Intel 4004, 4040 and 8008; DEC PDP-1, PDP-8 and VAX; RCA CDP1802; TI TMS1000; Xilinx MicroBlaze; Analog Devices SHARC. See [Supported Architectures](Supported%20Architectures.md) for the list.
+
+**Where it stands:** this is early verification. The regression test shows that results stay the same from one change to the next. Many new processors have been tested only on synthetic samples, and verification on real firmware, including data flow results, continues.
+
+**Next:** real-world case studies, and software support documentation generated from the model.
+
+If you have legacy software or firmware you are authorized to analyze and would like to try this on it, see [Contact](#contact).
+
+---
+
 # Evidence First
 
 The most significant artifact currently published in this repository is a generated Data Flow Diagram (DFD) consisting of approximately **3,883 pages**.
@@ -99,6 +119,8 @@ We have run extensive testing, though its depth varies by processor.
 - **DSPs:** TMS320C1x, C2x, C3x, C5x, C54x, C55x, C6x, DSP56000, OakDSP, Hexagon
 - **Virtual machines and bytecode:** JVM, Dalvik, .NET CIL, WebAssembly, EFI Byte Code, BPF
 - **Mainframe and military:** IBM System/370, plus continued support for several legacy military processors
+
+More processors were added in December 2026 and are in early verification. They are listed in [Supported Architectures](Supported%20Architectures.md).
 
 ---
 
