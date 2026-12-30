@@ -48,9 +48,9 @@ KDS now works from a program's binary image as well as from assembly source.
 
 **Binary → disassembly → parsed model → flowcharts and data flow diagrams**
 
-- **237 processors** supported by the parser and flowcharter
-- **234** of them also supported by the new disassembler (raw binary, Intel HEX and Motorola S-record)
-- An automated regression test covers the full chain for those 234 and passes on macOS and Linux
+- **265 processor variants**, covering thousands of chip part numbers, with knowledge bases for the parser and flowcharter
+- **262** of them can also start from a binary image through the new disassembler (raw binary, Intel HEX and Motorola S-record)
+- An automated regression test covers the binary chain for those 262
 
 **Newly added processors include:** Intel 4004, 4040 and 8008; DEC PDP-1, PDP-8 and VAX; RCA CDP1802; TI TMS1000; Xilinx MicroBlaze; Analog Devices SHARC. See [Supported Architectures](Supported%20Architectures.md) for the list.
 
