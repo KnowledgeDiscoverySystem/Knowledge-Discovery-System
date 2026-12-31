@@ -48,9 +48,9 @@ KDS now works from a program's binary image as well as from assembly source.
 
 **Binary → disassembly → parsed model → flowcharts and data flow diagrams**
 
-- **265 processor variants**, covering thousands of chip part numbers, with knowledge bases for the parser and flowcharter
-- **262** of them can also start from a binary image through the new disassembler (raw binary, Intel HEX and Motorola S-record)
-- An automated regression test covers the binary chain for those 262
+- **270 processor variants**, covering thousands of chip part numbers, with knowledge bases for the parser and flowcharter
+- **267** of them can also start from a binary image through the new disassembler (raw binary, Intel HEX and Motorola S-record)
+- An automated regression test covers the binary chain for those 267
 
 **Newly added processors include:** Intel 4004, 4040 and 8008; DEC PDP-1, PDP-8 and VAX; RCA CDP1802; TI TMS1000; Xilinx MicroBlaze; Analog Devices SHARC. See [Supported Architectures](Supported%20Architectures.md) for the list.
 
@@ -117,7 +117,7 @@ We have run extensive testing, though its depth varies by processor.
 - **6502 family:** 6502, 65816, M740, SPC700
 - **Zilog family and relatives:** Z80, Z380, Z8, Z8002, SM83
 - **8-bit microcontrollers:** 8048, 8085, 80C51, PIC, AVR, ST6, ST7, STM8, SAM8, M8C, C39, KR1878
-- **Other microcontrollers and minicomputers:** 80196, 78K0, 78K0S, RL78, H8/300, H8/500, ST9, ST20, MSP430, PDP-11, CP1600, CR16, C166, M16, M16C, M7900, XA, MN102, MN103, F2MC-8L, F2MC-16, TLCS-90, TLCS-900
+- **Other microcontrollers and minicomputers:** 80196, 78K0, 78K0S, RL78, H8/300, H8/300H, H8/500, ST9, ST20, MSP430, PDP-11, CP1600, CR16, C166, M16, M16C, M7900, XA, MN102, MN103, F2MC-8L, F2MC-16, TLCS-90, TLCS-900
 - **DSPs:** TMS320C1x, C2x, C3x, C5x, C54x, C55x, C6x, DSP56000, OakDSP, Hexagon
 - **Virtual machines and bytecode:** JVM, Dalvik, .NET CIL, WebAssembly, EFI Byte Code, BPF
 - **Mainframe and military:** IBM System/370, plus continued support for several legacy military processors
