@@ -4,6 +4,10 @@
 
 This repository and all associated content, including but not limited to documentation, methodology descriptions, conceptual frameworks, process explanations, diagrams, narratives, and any other written or structural materials (collectively, the “Materials”), are the exclusive intellectual property of the author.
 
+## Exception: third-party open source material
+
+The folder `grbl-binary-to-dfd/` contains Grbl and material derived from it. It is licensed under the GNU General Public License, version 3 or later (see `grbl-binary-to-dfd/LICENSE`), and this proprietary license does not apply to it.
+
 ## 1. No Permission Granted
 No part of the Materials may be:
 

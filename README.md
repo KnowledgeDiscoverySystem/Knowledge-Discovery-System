@@ -64,6 +64,12 @@ If you have legacy software or firmware you are authorized to analyze and would 
 
 ---
 
+## Demonstration: Grbl from binary to diagrams
+
+[815 linked data flow diagram pages](grbl-binary-to-dfd/README.md) produced from the stripped binary of the Grbl CNC firmware.
+
+---
+
 # Evidence First
 
 The most significant artifact currently published in this repository is a generated Data Flow Diagram (DFD) consisting of approximately **3,883 pages**.
