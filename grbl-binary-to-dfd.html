@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grbl Reverse Engineering: Data Flow Diagrams from an ATmega328P Binary | Knowledge Discovery System</title>
+  <meta name="description" content="815 linked data flow diagram pages recovered from the stripped binary of Grbl v1.1h, the ATmega328P CNC controller firmware, without using its source code.">
+  <link rel="canonical" href="https://knowledgediscoverysystem.github.io/Knowledge-Discovery-System/grbl-binary-to-dfd.html">
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, sans-serif; max-width: 800px; margin: 2.5rem auto; padding: 0 1rem; line-height: 1.65; color: #222; }
+    h1 { font-size: 1.9rem; line-height: 1.25; }
+    h2 { margin-top: 2.2rem; border-bottom: 1px solid #ddd; padding-bottom: .3rem; }
+    a { color: #0b5cad; }
+    nav { margin: 1rem 0 2rem; padding: .75rem 1rem; background: #f0f5fb; border-radius: 6px; }
+    nav a { margin-right: 1rem; white-space: nowrap; }
+    .start { display: inline-block; padding: .6rem 1rem; background: #0b5cad; color: #fff; border-radius: 6px; text-decoration: none; }
+    footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #ddd; color: #555; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="dfd-arm64-vendoradmin.html">ARM64 DFD</a>
+    <a href="grbl-binary-to-dfd.html">Grbl DFD</a>
+    <a href="cpp-case-model-vendoradmin.html">C++ CASE model</a>
+    <a href="services.html">Services</a>
+    <a href="supported-architectures.html">Supported architectures</a>
+    <a href="https://github.com/KnowledgeDiscoverySystem/Knowledge-Discovery-System">Source repository</a>
+  </nav>
+
+  <h1>Grbl: from a binary image to data flow diagrams</h1>
+  <p>How do you document a system when you have no source code? The Knowledge Discovery System (KDS) was given only the stripped binary of Grbl v1.1h, the CNC motion controller for the ATmega328P (8-bit AVR), and produced 815 linked pages of data flow diagrams.</p>
+  <p><a class="start" href="grbl-binary-to-dfd/pdf/Page_1.pdf">Open the diagram (Page 1, PDF)</a></p>
+
+  <h2>Binary to diagrams</h2>
+  <p>Binary (29,738 bytes) &rarr; disassembly &rarr; parser &rarr; data flow diagrams. There were no symbols, debug information or C code to start from, and the firmware was compiled with link-time optimisation. Routines are labelled by address, for example <code>sub_6E50</code>.</p>
+
+  <h2>Checked against the source</h2>
+  <p>Grbl is open source, so its C code served afterwards as the answer key. These checks were run on the parser output before data flow compression:</p>
+  <ul>
+    <li>413 calls and jumps between routines: 410 found directly, 3 as interrupt links, none missing.</li>
+    <li>191 of 191 reads and writes of shared variables found.</li>
+    <li>6 interrupt links, derived from the disassembly, were supplied in a link file, because no instruction calls an interrupt service routine.</li>
+  </ul>
+
+  <h2>How to navigate it</h2>
+  <ol>
+    <li>Download the <a href="https://github.com/KnowledgeDiscoverySystem/Knowledge-Discovery-System/tree/main/grbl-binary-to-dfd">grbl-binary-to-dfd folder</a> (with the repository ZIP), keeping the PDF file names.</li>
+    <li>Open <code>pdf/Page_1.pdf</code> with <strong>Adobe Acrobat Reader</strong>. A browser's built-in viewer may not follow the links between pages.</li>
+  </ol>
+
+  <h2>Licence</h2>
+  <p>Grbl is copyright Sungeun K. Jeon / Gnea Research LLC, Simen Svale Skogsrud and Jens Geisler, under the <a href="grbl-binary-to-dfd/LICENSE">GNU General Public License, version 3 or later</a>, with no warranty. The diagrams and disassembly derived from it are published under the same licence, with the <a href="https://github.com/KnowledgeDiscoverySystem/Knowledge-Discovery-System/tree/main/grbl-binary-to-dfd/source">corresponding source</a>. This project is not affiliated with or endorsed by the Grbl authors.</p>
+  <p>Back to the <a href="index.html">Knowledge Discovery System overview</a>, or see the <a href="supported-architectures.html">supported architectures</a>.</p>
+
+  <footer>Knowledge Discovery System</footer>
+</body>
+</html>
