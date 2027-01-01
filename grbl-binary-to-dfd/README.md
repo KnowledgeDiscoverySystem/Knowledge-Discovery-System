@@ -24,12 +24,12 @@ The PDFs stored in this repository use web links, so use the ZIPs above for offl
 | View at actual size, for reading names | **Command + 1** (Mac) or **Ctrl + 1** (Windows) |
 | Open the page behind a process or off-page box | Click the box |
 | See the source code of a process | Click the small note icon at the top left of its box, where there is one |
-| See what a dataflow carries (`pdf-compressed/` only) | Click the name on the line. A "Data packages" page opens; find the bold heading with that name |
+| See what a dataflow carries | Click the name on the line. A "Data packages" page opens; find the bold heading with that name |
 | Return from a "Data packages" page | Click **< Back to diagram** at the top left |
 | Go back to where you were, at the same zoom | In a browser use Back. In Acrobat use Previous View: **Command + Left Arrow** (Mac) or **Alt + Left Arrow** (Windows) |
 | Read a very large page | It opens on an overview. Click an area or a tab to see that section, and the **Overview** tab to return |
 
-Package names are not underlined or coloured; the pointer changes when it is over one. Two lines can have the same name and carry different items. In `pdf/`, every data item is named on its own line, so there are no package pages.
+Package names are not underlined or coloured; the pointer changes when it is over one. Two lines can have the same name and carry different items. In `pdf/`, every data item is named on its own line, and clicking a name lists everything passed between those two boxes. Lines carrying only control are not clickable.
 
 Routines are labelled by address (for example `sub_6E50`), because a stripped binary has no names.
 
