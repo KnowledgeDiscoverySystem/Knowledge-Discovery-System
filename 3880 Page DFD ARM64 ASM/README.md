@@ -33,3 +33,9 @@ https://github.com/KnowledgeDiscoverySystem/Knowledge-Discovery-System/blob/main
 ```
 
 Each page also carries internal navigation links to related pages, generated as part of the reconstruction.
+
+## Viewing
+
+- **Online:** open [Page 1](https://knowledgediscoverysystem.github.io/Knowledge-Discovery-System/3880%20Page%20DFD%20ARM64%20ASM/Page_1.pdf) and click through in your browser.
+- **Offline:** download [arm64-dfd.zip](https://github.com/KnowledgeDiscoverySystem/Knowledge-Discovery-System/releases/latest/download/arm64-dfd.zip), unzip it, and open `Page_1.pdf` in Adobe Acrobat Reader. The PDFs stored in this repository use web links.
+- [How to navigate](https://knowledgediscoverysystem.github.io/Knowledge-Discovery-System/dfd-arm64-vendoradmin.html#navigate)

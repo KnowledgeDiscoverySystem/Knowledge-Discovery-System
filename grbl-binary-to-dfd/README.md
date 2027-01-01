@@ -8,9 +8,28 @@ The tools worked from the binary alone. The C source was used afterwards, as the
 
 ## How to view
 
-1. Download the repository (**Code > Download ZIP**) or clone it.
-2. Open `pdf/Page_1.pdf` in Adobe Acrobat Reader.
-3. Click a process to open its page. Keep all the PDFs in one folder, because the links go from file to file. GitHub's own PDF viewer does not follow them.
+**Online:** open [full data flow](https://knowledgediscoverysystem.github.io/Knowledge-Discovery-System/grbl-binary-to-dfd/pdf/Page_1.pdf) or [compressed data flow](https://knowledgediscoverysystem.github.io/Knowledge-Discovery-System/grbl-binary-to-dfd/pdf-compressed/Page_1.pdf) and click through in your browser. Each diagram page links to its other version.
+
+**Offline:** download [grbl-dfd-full.zip](https://github.com/KnowledgeDiscoverySystem/Knowledge-Discovery-System/releases/latest/download/grbl-dfd-full.zip) or [grbl-dfd-compressed.zip](https://github.com/KnowledgeDiscoverySystem/Knowledge-Discovery-System/releases/latest/download/grbl-dfd-compressed.zip), unzip it, and open `Page_1.pdf` in Adobe Acrobat Reader.
+
+The PDFs stored in this repository use web links, so use the ZIPs above for offline reading.
+
+## How to navigate
+
+| To | Do this |
+|---|---|
+| Zoom in | **Command + Plus** (Mac) or **Ctrl + Plus** (Windows), or pinch outward on a trackpad |
+| Zoom out | **Command + Minus** (Mac) or **Ctrl + Minus** (Windows), or pinch inward |
+| See the whole page again | **Command + 0** (Mac) or **Ctrl + 0** (Windows) |
+| View at actual size, for reading names | **Command + 1** (Mac) or **Ctrl + 1** (Windows) |
+| Open the page behind a process or off-page box | Click the box |
+| See the source code of a process | Click the small note icon at the top left of its box, where there is one |
+| See what a dataflow carries (`pdf-compressed/` only) | Click the name on the line. A "Data packages" page opens; find the bold heading with that name |
+| Return from a "Data packages" page | Click **< Back to diagram** at the top left |
+| Go back to where you were, at the same zoom | In a browser use Back. In Acrobat use Previous View: **Command + Left Arrow** (Mac) or **Alt + Left Arrow** (Windows) |
+| Read a very large page | It opens on an overview. Click an area or a tab to see that section, and the **Overview** tab to return |
+
+Package names are not underlined or coloured; the pointer changes when it is over one. Two lines can have the same name and carry different items. In `pdf/`, every data item is named on its own line, so there are no package pages.
 
 Routines are labelled by address (for example `sub_6E50`), because a stripped binary has no names.
 
@@ -34,15 +53,16 @@ These checks were run on the parser output before data flow compression:
 
 Interrupt service routines are not called by any instruction, so their six places in the hierarchy were supplied in a link file.
 
-## Data flow compression
+## Full and compressed data flow
 
-The pages here use compressed data flow, which groups data passed between routines into packages. It reduces the lines in the diagrams from 322,296 to 97,975.
+The main pages, in `pdf/`, show every data item by name. A second set, in `pdf-compressed/`, groups the data passed between routines into packages, which reduces the lines in the diagrams from 322,296 to 97,975. It is easier to read: click a package name to see a list of what it carries.
 
 ## What is in this folder
 
 | Folder | Contents |
 |---|---|
-| `pdf/` | The data flow diagrams, starting at `Page_1.pdf` |
+| `pdf/` | The full data flow diagrams, starting at `Page_1.pdf` |
+| `pdf-compressed/` | The same program with compressed data flow |
 | `binary/` | The program analysed |
 | `disassembly/` | The listing recovered by UniversalDisassembler |
 | `source/` | The Grbl source and Makefile for the binary |

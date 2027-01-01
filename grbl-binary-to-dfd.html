@@ -32,6 +32,13 @@
   <p>How do you document a system when you have no source code? The Knowledge Discovery System (KDS) was given only the stripped binary of Grbl v1.1h, the CNC motion controller for the ATmega328P (8-bit AVR), and produced 815 linked pages of data flow diagrams.</p>
   <p><a class="start" href="grbl-binary-to-dfd/pdf/Page_1.pdf">Open the diagram (Page 1, PDF)</a></p>
 
+  <h2>Two views of the same analysis</h2>
+  <ul>
+    <li><a href="grbl-binary-to-dfd/pdf/Page_1.pdf">Full data flow (Page 1, PDF)</a>: every data item is shown by name. This is the main set.</li>
+    <li><a href="grbl-binary-to-dfd/pdf-compressed/Page_1.pdf">Compressed data flow (Page 1, PDF)</a>: data passed between routines is grouped into packages, for a less crowded overview. Click a package name to list what it carries.</li>
+  </ul>
+  <p>Compression reduces the lines in the diagrams from 322,296 to 97,975.</p>
+
   <h2>Binary to diagrams</h2>
   <p>Binary (29,738 bytes) &rarr; disassembly &rarr; parser &rarr; data flow diagrams. There were no symbols, debug information or C code to start from, and the firmware was compiled with link-time optimisation. Routines are labelled by address, for example <code>sub_6E50</code>.</p>
 
@@ -43,10 +50,26 @@
     <li>6 interrupt links, derived from the disassembly, were supplied in a link file, because no instruction calls an interrupt service routine.</li>
   </ul>
 
-  <h2>How to navigate it</h2>
+  <h2 id="navigate">How to navigate it</h2>
+  <h3>Online</h3>
   <ol>
-    <li>Download the <a href="https://github.com/KnowledgeDiscoverySystem/Knowledge-Discovery-System/tree/main/grbl-binary-to-dfd">grbl-binary-to-dfd folder</a> (with the repository ZIP), keeping the PDF file names.</li>
-    <li>Open <code>pdf/Page_1.pdf</code> with <strong>Adobe Acrobat Reader</strong>. A browser's built-in viewer may not follow the links between pages.</li>
+    <li>Click either version of Page 1 above. The diagram opens in your web browser.</li>
+    <li>Click a process or off-page box to open its page. Use the browser's Back button to return.</li>
+    <li>Zoom with Command + Plus and Command + Minus (Mac) or Ctrl + Plus and Ctrl + Minus (Windows), or pinch. The viewer's fit-to-page button shows the whole page again.</li>
+    <li>Where a process has a small note icon, click it to see source code. Some browser viewers do not show the note text; Adobe Acrobat Reader does.</li>
+    <li>In the compressed set, click the name on a dataflow line to list what it carries, then click <strong>&lt; Back to diagram</strong> to return.</li>
+    <li>A page too large to read on one sheet opens on an overview. Click an area or a tab to see that section, and the Overview tab to return.</li>
+    <li>The line at the top of each diagram page switches between the full and compressed versions of that page.</li>
+  </ol>
+  <h3>Offline, in Acrobat</h3>
+  <ol>
+    <li>Download <a href="https://github.com/KnowledgeDiscoverySystem/Knowledge-Discovery-System/releases/latest/download/grbl-dfd-full.zip">the full data flow set (ZIP)</a> and unzip it, keeping the file names.</li>
+    <li>Open <code>pdf/Page_1.pdf</code> with <strong>Adobe Acrobat Reader</strong>. The links in this copy go from file to file, which browser viewers do not follow.</li>
+    <li>Click a box to open its page. To go back to where you were, press Command + Left Arrow (Mac) or Alt + Left Arrow (Windows).</li>
+    <li>Zoom with Command/Ctrl + Plus or Minus. Command/Ctrl + 0 shows the whole page, and Command/Ctrl + 1 shows actual size.</li>
+    <li>For the compressed set, download <a href="https://github.com/KnowledgeDiscoverySystem/Knowledge-Discovery-System/releases/latest/download/grbl-dfd-compressed.zip">the compressed data flow set (ZIP)</a>.</li>
+    <li>In the compressed set, click the name on a dataflow line to list what it carries, then click <strong>&lt; Back to diagram</strong> to return.</li>
+    <li>A page too large to read on one sheet opens on an overview. Click an area or a tab to see that section, and the Overview tab to return.</li>
   </ol>
 
   <h2>Licence</h2>

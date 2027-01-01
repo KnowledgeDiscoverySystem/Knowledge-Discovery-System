@@ -30,8 +30,8 @@ stream
             </dc:creator>
         </rdf:Description>
         <rdf:Description rdf:about="" pdf:Producer="Qt 6.11.1" pdf:Trapped="False"/>
-        <rdf:Description rdf:about="" xmp:CreatorTool="" xmp:CreateDate="2026-12-31T02:21:11-08:00" xmp:ModifyDate="2026-12-31T02:21:11-08:00" xmp:MetadataDate="2026-12-31T02:21:11-08:00"/>
-        <rdf:Description rdf:about="" xmpMM:DocumentID="uuid:5e113c96-86b0-4b51-bf83-3976140c48e9" xmpMM:VersionID="1" xmpMM:RenditionClass="default"/>
+        <rdf:Description rdf:about="" xmp:CreatorTool="" xmp:CreateDate="2027-01-01T12:46:44-08:00" xmp:ModifyDate="2027-01-01T12:46:44-08:00" xmp:MetadataDate="2027-01-01T12:46:44-08:00"/>
+        <rdf:Description rdf:about="" xmpMM:DocumentID="uuid:8406fbe6-7e36-405b-94ae-3d5ce9aeabcf" xmpMM:VersionID="1" xmpMM:RenditionClass="default"/>
     </rdf:RDF>
 </x:xmpmeta>
 <?xpacket end='w'?>
@@ -51,29 +51,46 @@ endobj
 endobj
 5 0 obj
 <<
-/Annots 6 0 R
-/Contents 37 0 R
-/MediaBox [ 0 0 3242 4992 ]
+/Annots [ 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R 24 0 R 25 0 R 26 0 R 27 0 R 28 0 R 29 0 R 30 0 R 31 0 R 32 0 R 33 0 R 34 0 R 35 0 R 36 0 R 37 0 R 38 0 R 39 0 R 40 0 R 41 0 R 42 0 R 43 0 R 44 0 R 45 0 R 46 0 R 47 0 R 48 0 R 49 0 R 50 0 R 51 0 R 52 0 R 53 0 R 54 0 R 55 0 R 56 0 R 57 0 R 58 0 R 59 0 R 60 0 R 61 0 R 62 0 R 63 0 R 64 0 R 65 0 R 66 0 R 67 0 R 68 0 R 69 0 R 70 0 R 71 0 R 72 0 R 73 0 R 74 0 R 75 0 R 76 0 R 77 0 R 78 0 R 79 0 R 80 0 R 81 0 R 82 0 R 83 0 R 84 0 R 85 0 R 86 0 R 87 0 R 88 0 R 89 0 R 90 0 R 91 0 R 92 0 R 93 0 R 94 0 R 95 0 R 96 0 R 97 0 R 98 0 R 99 0 R 100 0 R 101 0 R 102 0 R 103 0 R 104 0 R 105 0 R 106 0 R 107 0 R 108 0 R 109 0 R 110 0 R 111 0 R 112 0 R 113 0 R 114 0 R 115 0 R 116 0 R 117 0 R 118 0 R 119 0 R 120 0 R 121 0 R 122 0 R 123 0 R 124 0 R 141 0 R 142 0 R ]
+/Contents [ 139 0 R 125 0 R 140 0 R ]
+/MediaBox [ 0.0 0.0 2041 11697.42 ]
 /Parent 4 0 R
-/Resources 38 0 R
-/TrimBox [ 0 0 3242 4992 ]
+/Resources <<
+/ColorSpace <<
+/CSp /DeviceRGB
+/CSpcmyk /DeviceCMYK
+/CSpg /DeviceGray
+/PCSp 127 0 R
+/PCSpcmyk 128 0 R
+/PCSpg 129 0 R
+>>
+/ExtGState <<
+/GSa 130 0 R
+>>
+/Font <<
+/F11 131 0 R
+/KdsBar 138 0 R
+>>
+/Pattern <<
+>>
+/XObject <<
+>>
+>>
+/TrimBox [ 0 0 2041 11581 ]
 /Type /Page
 >>
 endobj
 6 0 obj
-[ 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R 24 0 R 25 0 R 26 0 R 27 0 R 28 0 R 29 0 R 30 0 R 31 0 R 32 0 R 33 0 R 34 0 R 35 0 R 36 0 R ]
+[ 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R 24 0 R 25 0 R 26 0 R 27 0 R 28 0 R 29 0 R 30 0 R 31 0 R 32 0 R 33 0 R 34 0 R 35 0 R 36 0 R 37 0 R 38 0 R 39 0 R 40 0 R 41 0 R 42 0 R 43 0 R 44 0 R 45 0 R 46 0 R 47 0 R 48 0 R 49 0 R 50 0 R 51 0 R 52 0 R 53 0 R 54 0 R 55 0 R 56 0 R 57 0 R 58 0 R 59 0 R 60 0 R 61 0 R 62 0 R 63 0 R 64 0 R 65 0 R 66 0 R 67 0 R 68 0 R 69 0 R 70 0 R 71 0 R 72 0 R 73 0 R 74 0 R 75 0 R 76 0 R 77 0 R 78 0 R 79 0 R 80 0 R 81 0 R 82 0 R 83 0 R 84 0 R 85 0 R 86 0 R 87 0 R 88 0 R 89 0 R 90 0 R 91 0 R 92 0 R 93 0 R 94 0 R 95 0 R 96 0 R 97 0 R 98 0 R 99 0 R 100 0 R 101 0 R 102 0 R 103 0 R 104 0 R 105 0 R 106 0 R 107 0 R 108 0 R 109 0 R 110 0 R 111 0 R 112 0 R 113 0 R 114 0 R 115 0 R 116 0 R 117 0 R 118 0 R 119 0 R 120 0 R 121 0 R 122 0 R 123 0 R 124 0 R ]
 endobj
 7 0 obj
 <<
 /A <<
-/D [ 0 /Fit ]
-/F (Page\137706\056pdf)
-/NewWindow false
-/S /GoToR
-/Type /Action
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137706\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 2170 507 2231 466 ]
+/Rect [ 1230 61 1291 20 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -81,14 +98,11 @@ endobj
 8 0 obj
 <<
 /A <<
-/D [ 0 /Fit ]
-/F (Page\137683\056pdf)
-/NewWindow false
-/S /GoToR
-/Type /Action
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137706\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 2170 574 2231 533 ]
+/Rect [ 1230 121 1291 80 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -96,14 +110,11 @@ endobj
 9 0 obj
 <<
 /A <<
-/D [ 0 /Fit ]
-/F (Page\137682\056pdf)
-/NewWindow false
-/S /GoToR
-/Type /Action
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137706\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 2170 708 2231 667 ]
+/Rect [ 1230 181 1291 140 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -111,14 +122,11 @@ endobj
 10 0 obj
 <<
 /A <<
-/D [ 0 /Fit ]
-/F (Page\137663\056pdf)
-/NewWindow false
-/S /GoToR
-/Type /Action
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137706\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 2170 842 2231 801 ]
+/Rect [ 1230 251 1291 200 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -126,14 +134,11 @@ endobj
 11 0 obj
 <<
 /A <<
-/D [ 0 /Fit ]
-/F (Page\137648\056pdf)
-/NewWindow false
-/S /GoToR
-/Type /Action
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137706\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 2170 909 2231 868 ]
+/Rect [ 1230 311 1291 270 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -141,14 +146,11 @@ endobj
 12 0 obj
 <<
 /A <<
-/D [ 0 /Fit ]
-/F (Page\137646\056pdf)
-/NewWindow false
-/S /GoToR
-/Type /Action
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137706\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 2170 976 2231 935 ]
+/Rect [ 1230 371 1291 330 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -156,14 +158,11 @@ endobj
 13 0 obj
 <<
 /A <<
-/D [ 0 /Fit ]
-/F (Page\137688\056pdf)
-/NewWindow false
-/S /GoToR
-/Type /Action
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137683\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 2170 1445 2251 1404 ]
+/Rect [ 1230 431 1291 390 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -171,14 +170,11 @@ endobj
 14 0 obj
 <<
 /A <<
-/D [ 0 /Fit ]
-/F (Page\137641\056pdf)
-/NewWindow false
-/S /GoToR
-/Type /Action
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137683\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 2170 1512 2231 1471 ]
+/Rect [ 1230 491 1291 450 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -186,14 +182,11 @@ endobj
 15 0 obj
 <<
 /A <<
-/D [ 0 /Fit ]
-/F (Page\137650\056pdf)
-/NewWindow false
-/S /GoToR
-/Type /Action
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137683\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 2170 1646 2251 1605 ]
+/Rect [ 1230 551 1291 510 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -201,14 +194,11 @@ endobj
 16 0 obj
 <<
 /A <<
-/D [ 0 /Fit ]
-/F (Page\137491\056pdf)
-/NewWindow false
-/S /GoToR
-/Type /Action
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137683\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 2170 1780 2231 1739 ]
+/Rect [ 1230 611 1291 570 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -216,14 +206,11 @@ endobj
 17 0 obj
 <<
 /A <<
-/D [ 0 /Fit ]
-/F (Page\137687\056pdf)
-/NewWindow false
-/S /GoToR
-/Type /Action
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137683\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 2170 1847 2231 1806 ]
+/Rect [ 1230 671 1291 630 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -231,14 +218,11 @@ endobj
 18 0 obj
 <<
 /A <<
-/D [ 0 /Fit ]
-/F (Page\137690\056pdf)
-/NewWindow false
-/S /GoToR
-/Type /Action
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137683\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 2170 1914 2251 1873 ]
+/Rect [ 1230 731 1291 690 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -246,14 +230,11 @@ endobj
 19 0 obj
 <<
 /A <<
-/D [ 0 /Fit ]
-/F (Page\137444\056pdf)
-/NewWindow false
-/S /GoToR
-/Type /Action
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137683\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 2170 2182 2231 2141 ]
+/Rect [ 1230 791 1291 750 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -261,14 +242,11 @@ endobj
 20 0 obj
 <<
 /A <<
-/D [ 0 /Fit ]
-/F (Page\137801\056pdf)
-/NewWindow false
-/S /GoToR
-/Type /Action
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137683\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 2170 2316 2231 2275 ]
+/Rect [ 1230 861 1291 810 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -276,14 +254,11 @@ endobj
 21 0 obj
 <<
 /A <<
-/D [ 0 /Fit ]
-/F (Page\137687\056pdf)
-/NewWindow false
-/S /GoToR
-/Type /Action
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137683\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 2170 2450 2231 2409 ]
+/Rect [ 1230 921 1291 880 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -291,14 +266,11 @@ endobj
 22 0 obj
 <<
 /A <<
-/D [ 0 /Fit ]
-/F (Page\137491\056pdf)
-/NewWindow false
-/S /GoToR
-/Type /Action
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137682\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 2170 2517 2231 2476 ]
+/Rect [ 1230 1531 1291 1490 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -306,14 +278,11 @@ endobj
 23 0 obj
 <<
 /A <<
-/D [ 0 /Fit ]
-/F (Page\137706\056pdf)
-/NewWindow false
-/S /GoToR
-/Type /Action
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137663\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 2170 2584 2231 2543 ]
+/Rect [ 1230 1651 1291 1610 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -321,14 +290,11 @@ endobj
 24 0 obj
 <<
 /A <<
-/D [ 0 /Fit ]
-/F (Page\137687\056pdf)
-/NewWindow false
-/S /GoToR
-/Type /Action
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137663\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 770 672 831 631 ]
+/Rect [ 1230 1711 1291 1670 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -336,14 +302,11 @@ endobj
 25 0 obj
 <<
 /A <<
-/D [ 0 /Fit ]
-/F (Page\137706\056pdf)
-/NewWindow false
-/S /GoToR
-/Type /Action
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137663\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 770 873 831 832 ]
+/Rect [ 1230 1771 1291 1730 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -351,14 +314,11 @@ endobj
 26 0 obj
 <<
 /A <<
-/D [ 0 /Fit ]
-/F (Page\137646\056pdf)
-/NewWindow false
-/S /GoToR
-/Type /Action
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137663\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 770 940 831 899 ]
+/Rect [ 1230 1831 1291 1790 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -366,14 +326,11 @@ endobj
 27 0 obj
 <<
 /A <<
-/D [ 0 /Fit ]
-/F (Page\137706\056pdf)
-/NewWindow false
-/S /GoToR
-/Type /Action
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137663\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 770 1610 831 1569 ]
+/Rect [ 1230 1891 1291 1850 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -381,14 +338,11 @@ endobj
 28 0 obj
 <<
 /A <<
-/D [ 0 /Fit ]
-/F (Page\137683\056pdf)
-/NewWindow false
-/S /GoToR
-/Type /Action
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137648\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 770 1677 831 1636 ]
+/Rect [ 1230 1951 1291 1910 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -396,14 +350,11 @@ endobj
 29 0 obj
 <<
 /A <<
-/D [ 0 /Fit ]
-/F (Page\137663\056pdf)
-/NewWindow false
-/S /GoToR
-/Type /Action
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137648\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 770 1811 831 1770 ]
+/Rect [ 1230 2011 1291 1970 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -411,14 +362,11 @@ endobj
 30 0 obj
 <<
 /A <<
-/D [ 0 /Fit ]
-/F (Page\137646\056pdf)
-/NewWindow false
-/S /GoToR
-/Type /Action
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137648\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 770 1878 831 1837 ]
+/Rect [ 1230 2081 1291 2030 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -426,14 +374,11 @@ endobj
 31 0 obj
 <<
 /A <<
-/D [ 0 /Fit ]
-/F (Page\137688\056pdf)
-/NewWindow false
-/S /GoToR
-/Type /Action
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137648\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 750 2146 831 2105 ]
+/Rect [ 1230 2141 1291 2100 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -441,14 +386,11 @@ endobj
 32 0 obj
 <<
 /A <<
-/D [ 0 /Fit ]
-/F (Page\137687\056pdf)
-/NewWindow false
-/S /GoToR
-/Type /Action
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137648\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 770 2213 831 2172 ]
+/Rect [ 1230 2211 1291 2170 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -456,109 +398,1199 @@ endobj
 33 0 obj
 <<
 /A <<
-/D [ 0 /Fit ]
-/F (Page\137444\056pdf)
-/NewWindow false
-/S /GoToR
-/Type /Action
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137648\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 3060 4772 3121 4731 ]
+/Rect [ 1230 2281 1291 2240 ]
 /Subtype /Link
 /Type /Annot
 >>
 endobj
 34 0 obj
 <<
-/Contents (P\137loc\1371B2A \055\055 disassembly\057grbl\056asm\054 lines 3176\0553189\072\012\012  3176\072 loc\1371B2A\072\012  3177\072 \011LDI     R24\054 0x32\012  3178\072 \011MUL     R24\054 R2\012  3179\072 \011MOVW    R30\054 R0\012  3180\072 \011MUL     R24\054 R3\012  3181\072 \011ADD     R31\054 R0\012  3182\072 \011EOR     R1\054 R1\012  3183\072 \011SUBI    R30\054 0x2a\012  3184\072 \011SBCI    R31\054 0xfd\012  3185\072 \011STD     Z\05334\054 R12\012  3186\072 \011STD     Z\05335\054 R13\012  3187\072 \011STD     Z\05336\054 R14\012  3188\072 \011STD     Z\05337\054 R15\012  3189\072 \011RJMP    loc\1371894)
-/Name /Comment
-/Open false
-/Rect [ 2742 4950 2756 4936 ]
-/Subtype /Text
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137648\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 2361 1291 2310 ]
+/Subtype /Link
 /Type /Annot
 >>
 endobj
 35 0 obj
 <<
-/Contents (P\137loc\1371B24 \055\055 disassembly\057grbl\056asm\054 lines 3172\0553175\072\012\012  3172\072 loc\1371B24\072\012  3173\072 \011MOV     R12\054 R1\012  3174\072 \011MOV     R13\054 R1\012  3175\072 \011MOVW    R14\054 R12)
-/Name /Comment
-/Open false
-/Rect [ 262 4950 276 4936 ]
-/Subtype /Text
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137648\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 2441 1291 2390 ]
+/Subtype /Link
 /Type /Annot
 >>
 endobj
 36 0 obj
 <<
-/Contents (P\137loc\1371A96 \055\055 disassembly\057grbl\056asm\054 lines 3114\0553171\072\012\012  3114\072 loc\1371A96\072\012  3115\072 \011LDD     R24\054 Y\05355\012  3116\072 \011LDD     R25\054 Y\05357\012  3117\072 \011CALL    sub\1371380\012  3118\072 \011LDD     R22\054 Y\05355\012  3119\072 \011LDD     R23\054 Y\05357\012  3120\072 \011LDI     R24\054 0x5a\012  3121\072 \011LDI     R25\054 0x06\012  3122\072 \011CALL    sub\1370640\012  3123\072 \011MOVW    R8\054 R22\012  3124\072 \011MOVW    R10\054 R24\012  3125\072 \011MOVW    R20\054 R14\012  3126\072 \011MOVW    R18\054 R12\012  3127\072 \011LDI     R22\054 0x00\012  3128\072 \011LDI     R23\054 0x00\012  3129\072 \011LDI     R24\054 0x80\012  3130\072 \011LDI     R25\054 0x3f\012  3131\072 \011CALL    sub\1376A86\012  3132\072 \011LDI     R18\054 0x00\012  3133\072 \011LDI     R19\054 0x00\012  3134\072 \011LDI     R20\054 0x00\012  3135\072 \011LDI     R21\054 0x3f\012  3136\072 \011CALL    sub\1377136\012  3137\072 \011CALL    sub\1377274\012  3138\072 \011MOVW    R12\054 R22\012  3139\072 \011MOVW    R14\054 R24\012  3140\072 \011LDS     R18\054 ram\1370677\012  3141\072 \011LDS     R19\054 ram\1370678\012  3142\072 \011LDS     R20\054 ram\1370679\012  3143\072 \011LDS     R21\054 ram\137067A\012  3144\072 \011MOVW    R24\054 R10\012  3145\072 \011MOVW    R22\054 R8\012  3146\072 \011CALL    sub\1377136\012  3147\072 \011MOVW    R20\054 R14\012  3148\072 \011MOVW    R18\054 R12\012  3149\072 \011CALL    sub\1377136\012  3150\072 \011MOVW    R8\054 R22\012  3151\072 \011MOVW    R10\054 R24\012  3152\072 \011MOVW    R20\054 R14\012  3153\072 \011MOVW    R18\054 R12\012  3154\072 \011LDI     R22\054 0x00\012  3155\072 \011LDI     R23\054 0x00\012  3156\072 \011LDI     R24\054 0x80\012  3157\072 \011LDI     R25\054 0x3f\012  3158\072 \011CALL    sub\1376A86\012  3159\072 \011MOVW    R18\054 R22\012  3160\072 \011MOVW    R20\054 R24\012  3161\072 \011MOVW    R24\054 R10\012  3162\072 \011MOVW    R22\054 R8\012  3163\072 \011CALL    sub\1376C86\012  3164\072 \011MOVW    R12\054 R22\012  3165\072 \011MOVW    R14\054 R24\012  3166\072 \011LDI     R18\054 0x00\012  3167\072 \011LDI     R19\054 0x00\012  3168\072 \011MOVW    R20\054 R18\012  3169\072 \011CALL    sub\1376C72\012  3170\072 \011SBRS    R24\054 7\054loc\1371B24\012  3171\072 \011RJMP    loc\1371B2A)
-/Name /Comment
-/Open false
-/Rect [ 1032 3320 1046 3306 ]
-/Subtype /Text
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137648\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 2511 1291 2470 ]
+/Subtype /Link
 /Type /Annot
 >>
 endobj
 37 0 obj
 <<
-/Filter /FlateDecode
-/Length 8503
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137646\056pdf)
 >>
-stream
-xœíMÏã8r€ïï¯Ðyæ’UÅ/ °=3 ‡ ƒ ‡ ‡ ;›Å¢g‘Iùû©’e‹¢^úµÜ´õaÎîL«)ÛKÅ‡U¥bñÿôËtÿõ¿Ýøå¿»/ÃŸ?üò¦•vúôO'ÿû4m ¡ûòÛÛïÝïo?¿ýÌÿ=ÿ)g{³¤ùèÛp´üM'Gòß¿¾ýëº¿÷_þým¸¾¶uäµ:tZùÆºà-GßŸ±ûß/ûãéÞßŒ7U$0møëDÄ7‘¶ûh‚²Z»Îx >´Îsk T!ð§ù“Ä_ŒÁ¦­_Þ\ˆÊY4iû7n÷Á()¦íÁ:…:ÚôŠiëxòÛ—ö€¬ÒÚëþ·“vc¼ÒVû.¹"·F>tüéäþ’Ö/oI’öooIï“öDRÉ'­—ûûR·<Ì¿ü!}Œ½âÌTˆï?¨S{/6ò1ž:}1¾û °ð 0yPžU(mDl/ª¿bÚúÎƒ²…eÇåuÉO"æÞ½ó úÖwTß~yPÒû¤=‘TrÅIëìAåò–5<ÂÂ“ˆÙ/}›¶÷×E­ÏOÈû‹’î1W½SOçªj)öŠí	Òö“l!‘­\qÒšô4iŸô4m?H0Ø%W<éD<éD¦Añ¤Y3‹'ÍJzŸ´§’¯ø¾¼¿¼ýµû‹póMøiF&Ÿ6ýÀ9ý5F†ÿˆ"í ³ÌÓ¨ˆxü2~ËCíó¯oü³1ÿÿ×¿t§_ütúã×ßøóŸ¢ŠÜS`@u¿~íþ±nþ±ûõoo^±ÌNí—3ÐŸqÊèˆ~rû3 ¨oOÏPñ;¶?c•§“¯ãŠg|ñ®Cñ;±?óÓ¯ƒèïwÉ(ä‡ÊHEçyDI»· " z×ñÕƒïœŒwg¬ïÈêÀ´µÎ¥­_Þœ3¶{ãk°^ð›´Ý96`YMÒ+&­Éýño'íÁñ­ã¨ÿí±•ƒÁf‰/3^1jð,ã°Kî/iýò–ô'iÿö–ô>iO%8^1mïïKAÞ7Ì;„ˆl¾8rÙƒº´{âQåµG+
-X µHï“5¶NÔØ.Â6™¢\(içÃ¨l`¢¤WLZóuiÏÔ¥=2ßCP~årÅ¨QÊÔ¥5{P—öþA{Ÿ´§¯˜¶NÔ{ò–Å0*Ï&`˜™K{ÚÓ´-Å·ä½<!–c†ò=ò¡Ã ÷˜öèÒ:yBI{?”P™Àö@Úî\$SPrÅ´5íiÚžö4i÷b"x¦ºüÊåŠ.ôƒª¼‰­“'”´÷OèÜû¤=‘TrÅ÷å}ë¼c5€r¬¢lð{þzÐ1ê6ïôgþT¼ëÏÅïüPiÞaëX\>ˆÆötÞ±ždÀ²8™wÅVLçòÁZ…Áúé¼Ãö1yEÀ·•þJÑâ	¤W['J—~ÚDb‹ÖðÏ}›´k´·–§ äŠeÈ‰	Õ%÷—´Ê`¹ô'içß{ŸþJ"©äŠIëx_
-ò¾eÞá±Ëö7›l³unOç¾Už)†é¼3>¨tÞIT:ï°Ø¬VÁÇéìØ|(ÄÉÇÖüA]>=¨K;D­€½×%Wd3n4ÍÔ¹5PçöÓƒzŸþJ"©äŠIkö Þ‘w?ïðˆâafbnªíÓž&íø¾´X.|ÜS°(=esE©›ôèÒ:yBIûi(±/àmœü
-ë(r¯#L®˜´Nz:¶Ozš~>™Æ+¦3F¢AÓygÔ¸É¼3ö>ý•DRÉß•÷­ó[|¿ÌOvø¢1LìÈ\›wîwütÞùùºðbT4û²–…ïõÓIátu	)öWúå‡y3ÝÿuÐý3ÿû·îßˆÿøwÝu_û65t÷?ÿùöù£ï¾óQ_Äâò{àBC›>÷å£ß¾†ö³¾…‚ºyxR’©ºÙ¢ºÑ;JõãéÌØðSñ£.ž)ÿ¼+1ºx¦ØS-»IÃÀAP <¯ÜüTö©†2·õ$v”µ†?´5<QÏ(ÏÝ›~‡Šß±¹êÞ¡†Cç=5Ä¡³[2t‡bïÝPäéêàjÈ¶n@žŸù¡*Ã&55ü˜†vù™|Î½IIBä·[‘®q¾cû‚-ýHaO“òj4ŒËix—ÚÈ>‘®†–$Žf;èÿ=´Iù»Ô°LÃÏ·ª![FÚ*Ù‡D	4™ÀÚ¸-5tUÕÐ`‚µŽ}]VC«Câë>WW›`Ë?_´ ó`jYÂìý‘Ä§,«T`ýbÈá¡UÊ ¦ œ·lØïÂôuñsUê±¬¹ƒRƒâ”m¡JElT“}•Š!X¥ùN©RW(å—ók‰JYíåÅ+[&º…;ho”Ç±Š]Ç¦KJ¹¨oïðÛ_¾x³eËì²‘Ø^*.1GF5<)›äDò¯a¯‡QÔmnyÙÎ–ö†Èf‚ŽÀ˜ ä%Á:jhÂðvaÐ¨äù•ŸìŸ†¨ÿì;ugÍc u˜GÊó2º…ü°‡ŒÂ¦[7ëÖÍÁÜT·HGäþãí¢Þ¹nZ#9ÝM·–Ä$Â=¦™U°öž÷UÔ­ê¦™óJ“h¬%v ·w¸éÖ‚°kÊ-‡ìI’÷{Z[è•Ó¸Ã6HR¡¾=Î¼+O²¬8P|{Y!„šâÊóÜ ô°Xk;*õ\ï$iÐ³'I /§Rå¼Œ²ueîQ)žü¢òì*\¥4KLò×(ö
-5Q{9ô]jXd^¾ç65ŒŽH–”>¸š¨ÀÉŠ[v s·wø…Õðóp&œN$ßùè%Ô25äƒ*:û*jhf_Bhjø]jø¹øk÷¼×´&jYæ6–8TÝu° ŒÜ©Ã&wúöïêUù*UžzïòF-jöFA/HÍÚ§JßkZ–)‹f­\´¿*/»åÐGñUùJ“%pA
-þ>'Kî0»L)âóÊØé&GŸ,ïRÃòÏ»Èf=X²pôŒsœÍZk¼ò~AŠÊ1Èv×—›—±¤*å½Qíic›,coã‚•ƒ¨TÑp¿ò»&KOìYºè6¦RHÊ6(£´Y-ûu{“åZKRR5Ž=K6ŠïIÔØ™ö¹h6ÈËG2S^W‹6ªaô`U$}ONÇ®ÔÐ¨@FwÒ@
-Ü‚$–VÃ‡®MÔPÌéSu¤ƒ«áùå—3F³ä»¼®^™”ËjxÏ;XÇFRT&ÐÁÕÐPÆ²»á ØƒåþïIY¼!UCÔÞª e)­†BCc#p‡‘½^ÒiÖWÃ®­°\9UCž©@,X½»O5P|£š;L–ïÖ.HÁijxGgYÐYdOYÛ•]ötRE\¡ÇµÔð¨G•rÄ^¯ó°±ì’Ç©”sAÊd/H§Ù“Jm`¹²ˆD|•Lç{°Î,Hi™"ËT*8Tdùà*u¡TˆFžójU‹ÿòËEÏž¥EôL‘sZ¥gN 
-nWÕ)·G¶:i•5ô:D‰@m­ÑãÔÐö,),Hijø¨$óËËö¿Ê³±T€‡%,y YÐ¥¤Óìi‚]ka :ãAyoøÐÊò™¨í C©B.%ãÑFìMÖrŽ¬HUÊùˆJr+_E¥¼,…	ë/=f°"U)¥\Û@Gì?ÊÖ<ÇË^„»rÖš,ËÉGWêIÞ¼Ö4UÃ(Ka¼;¶Àjè¬
-w¤Ä_Ü•°Á$óâÔ{—òÙ~c»ÉKZ–ÏxsP7`­8[ªRœ–m®R.*+î$+%þpAVýžTê.Ï²îdI²œrh7–0þ8•’$]í‚ùÃ«TÝ`…lb‰
-¬ßXò÷ã&>”¥06,Èvß“JmÀ³$’e-Á/Øÿfç*E=KÐ2×¡RW’²Ë‘±»TÊzíÌÆ’²§RV–¨X…¾'•Ú@H•\}07–`][¥HKY+õ
-”ï£å»JÖYi”T¥¼,ñd7¦RÕcY!(c¼é(€”ïk{;Ý¢†WÒU<D-åûœßX²ôÃ"ûìÁHù¾¸«}?ÙgkMÊ÷…¸±ë‡©¡ÕÄž%šåM—¨áí	>©Y:âŒÞØ«óÚjhd¿yàËÒFâA³1îP©ac÷r)……*$åû6¦RÃZpR¾Ï.H?9†J=-kQ–ŽKËÆxœJaò}~AúÉáUª²ýENJñùÛSîrâ#V)UŠdéˆRIÖ·¿VK°.—Œ/[f÷ÄÙ¬õR¾/.ØÒr—jh!(‘ÕÐiöF	¤’lWì¯{¬ìYzX°¥å.UŠÏ˜õFÊ÷Ñ‚T’õÉ¶š–ëU¨‘ªaÐR¾li¹O›Í£’:-ÜaY:Â'º‡ú=*U¡êOªRÑH)>GS©Ç+"J)¾° ýä “åC÷”JTÊi²zaÁ–»T©‹à4KM¶¯hÕ¿K+ì)•ª¡AöFA/ØërŸjÈ8#6×¸ÃNÊêá‚”•VÃr=
-Ë}S5’²z¸`[Ì}ª!Ûl¤Iª;z)«g¤¹45\¤†÷ØyŽa²MÆÑÕðBC¶ö´l“ÑÔð{Ô°FñƒTY_¢l­qôLlzxàG)«¤Æ¬¯†«¹(e–]”»ÔÐ)Ål¿¹s5”J²GËù.5¬ûÂÌ¹Èž2šÛoî3ž'º<ÿ°¿Qü¡V¾ïcø®±ZÊ÷á‚­4wªRÃºPÊ÷¹©1{ŠçÝ³ÃÞ••ê÷¼ürÑHù>·`+Í«T$)ß¤Æ]¥jìš¨”× ¥ønL¥¶nï‹½Q«¤Æ¬omoïÐÊë¼!Ï˜ËyÄûTc5p‡”âƒ©1‡'[ÝL]–=K‚[iî“lçêB|@ÅBm™"7PêYÕ…<?!Pšl¿¹O²³{=Fö,Ñ/H9Ù»+rªRä­”L_°•æ>Uêì°ÐøDŒRc¢R-X%› €Öž[}`×Ý|¥”¶ìêD‹¶3â[ÓÍ¸_Ý€1QCð‘ØÝÇ~EÏU‘­Ó`D#Qlº#5<æŒ‰b4†™¸5›­2ôkc-vdØz±%,}¬†Ý9QC«!(ƒfA!ì]ª¡eÓNRæ:F¢Sd)ìÉƒÝà¤\¶o~‘•¨¡3DÊ[<ö> ¨‰'åh:>J{ç×z‘µ'5|ìv´‰zpFñ5¶V­²²²gï#ëž·&*Ã®6çÞ VX­/=q¬8(Ïº·íÒ
-—ò!¥ …HÈª‡Ñiø¦D%¥Ñ˜hN?ÁçNÿ¤¿e•=·‚¬t>ž®`€äiòíýöf´Ž¿½ýRÅ]ùþÎ÷cðãÎ¿;oÚüÒ© >–¢î•àÛ¹	)m¢‹ìþúöù5ÄGh=û{R’Ë8žI#ÖNºñ…íÆ‘;Ñ¤†Á9Ñ¨BÔÙ¸ýq8sRzæ§âwþ\<S¾Ž+Ü¾÷ÎûsYÁ¢Éõ‰>ã™SxÞ¡Ú™]6ÿÎÀ®÷îÚ¥sGOˆ½wæ‡¢n^˜¿ˆ¹‘a®!,•I+{ØH0G“&:K®"ÀdÁBôÐñaáYZŸ[`ëëP¼XÄTñÞ60_|>E´`|5xòNÑ¨bgreMtZEnIðZöÿb¹)ÑÒ¸u»áe—Ÿ)`ËÜºÒÓ¢!y{cÜòpùF®D"*O¹ÑålnsùÚèdëh¶»ä% VÞóàèºbnM®£¡ëŠÏxóKÑ] ËÐ…]rØà5ÊDX%¯o¦A/ƒ6‹yäV×ctáž—G_×ðUîŸwé1Þê'âËäµVµ‘áùØã’îÄ×'b³t”±úÉ7°;ÿ>ÀnÚüÒ©‡„±l†–`Ó–‹äj!L6Çf»ËÊ~äÁ*²¦nªàí{RÞ<".½3•ÃnW@uG¨îŠ[Yþµ‹g~äg/?CQÖåžâ±ðjÜˆW³½w
-+áuJSãr¼›ãÕT}§â5ÃÖ®?:^¯@Çß–†×†×Mà`Ä«7¼&Réa
-ã•ùšáõ$¹ŠxT^KüP÷xÅÊ%éî€ßÿ"sgH¾ÒÓâkë+2hH¾	ÉŠ‡0I
-°½€ÂÓ#¢©œ <(À,  u
-ˆXõHVÛDÏ'ì‚õ»U‘\"¦<°ÏÅB!¸R@áÃwÎ‡¤˜¸¥¸=·t¥AŠ‰[Š3·gn)ÖuK“AŠ†PÁ’Eöm.Xç¶AJ8Rj)õS©ôC’0¤ù ¥ª	õé %Ùà5DSw¿‡ƒÒÁ°?Î MÌ]jæîT*§!93wifîRmsƒK¦#ÛR[y7Œ£Òƒ½ä¶‰¹k·gî®&´‰¹kgæ®™»¶ö[
-di9bŸ”¼YkeÇ³ÞÂ”‡byÉØ.sn®,›;W•‚Y™Šâ™{zÚB~ÏÃ«K·=Ge%¼ºÄQq3GÅÍW×Qa¤FeØQñ’C¤ããµ¼V·M(§áµáõ™xM\L·=s-¼&.¦›¹˜næbºÚ)š†øV}è¨OÑÔÖ´,ó:H.£åŽW¿ÉÉõ‘ì“€‚o…©Tz ûY@ÁÏ
-¾v@¼l0å:ŠAG)R]·²éÑ‘\ÆÑI•ÉÉÏDrH‚¡!¦RéfAˆ0B„ÚAˆ3’­–¼#ˆÉ•\ÄÑ•eQÉÉÏDr¸-p1•Ê	À³ÀE˜.Bõµ¥|$÷© ,Íµ*Bn¯åðÄ–+u4¼¾^c„ˆ-1•JÓ8BÄY"V_[ÊêªAw
-^¯U<éYK÷Ë¯ÐÊIIEµY¯¯›À+ê1 Ð7¼&R˜òq†WÔy@a\Í×n^‘ì8jûôkŠ«áuÃ…»\^‹Ù,Þ†äM Y¶ª;#Ùè†ä‰Tz =CrÌ‘|’Üòx­„”1•÷µÜ‘Å{×FÞ.¢áõ¥ðê¼¶€ÂT*'¼æœ«ÂúÅªÎ…~™„öz­j*ëãµ{*7¼6¼>o©(BP€íÖY*z–JS˜`P€Ê…ZEkcg½#P.ê•Š.l9 Ðöé¸ÚÓØ§ã4ø0qÀq{øJÃÄÇ™3+;à,7YâÎx¼WvðÂìVoO\oï8KœÜVú*“Ê	a3'wVú
-+—¾b+Ìó“cÝö©ûàõJUuvŠ°¶ËãKìòx|Ia0l…Á2©ôÀšÃYa0¬\lD˜ÓÑ[ÑÂ•jíaWÜ«2Â6¼Fÿ!…èƒ0›8’¶9’S©ôÀ²3G’fŽ¤­íHê ´„ä.Z³+„­¿—F9œÇj÷-#ì;6e:ÂGrƒEåÖBXâHÎŠÊá¬¨Ö.*Wl„açúôk¾ÆZUvi…µ½k¯"ì0{×ž_R¸7X¸m%„%…ÛpV¸ÝÌ‘¬]¸MIDë;×§8ë¨[e¡:Ûe-Í½ï_ûX„ùÄ‘ôÍ‘œJ¥–Ÿ9’næHúÚŽ$_y„tÎ’·Ê›Õ¶¾SØ6X|¡¸–÷	Ž|ÃÑD*'ùGÞÍpä…#'9^}Æ¡qÔ¶Ón8’”ÅÂÅZ	GIQ,œÅÂYQ,¬]+FÉ3uŒ£>åBlXZ–rFÿapg-6gm*•>qæ¬…™³k;k!*mµï\:¨¨ãËV,iŒ^
-G‰³›³6•Ê	G3g-ÎœµXÛYc‹P¬£(yT|Ó­ÂG‹ª•=Â()RD,R´Â()RD³"E4+RDµ‹]æûTP
-q­ŠGCX+D8„%E}hƒE}VBXRÔ‡fE}hVÔ‡jõ‰>*26t¾O5:¼êDÛœóåqd€D¡y¬õÃ_^HS¹ Eþ‹ Ôhhš¶]äWK Î(¶©u&ˆ#µòm‘M{ûW@™MHfÈ¦Ré™EgŒ%³”µ¥WcbQy©<ÑÅÖ®R<×Ï©jm^c¡M?øÌH1Ó 6‘‰ðÊä¸Š•ïÛø…‡Øa( 3c+9³dX·z¯Q¯¡{aXh ›ÈDhæ ó¹Y6H®À,0'wo‘ˆ1´}G²•ý;Ò"›“ñ8’¦9’™Tz#ÌR3dóp˜©ìFZPÚS YìlmwÕç¬Ÿ;Ä^b±s?ø ‰ëCëgRbAÀç¦<Î–]UW’(užØ•Ôˆ~OEgVÚm¹ó¶–;?j‹Ž~r—±j¤dÊæðõôÍ91ˆ<¬é(xõ-Ÿ²¦Ahµ¸EŸí}‡ý«Hƒ«eH¬?2ËÕƒÿTdê†sNïz­X–Á=mûr<ƒ©’9ebo¹óá«sÕ%2áoóá˜|vj0cîY"µZ`eû/8ƒ¡m0Zš£/|DÃ2°®ÿJ÷Ie2XŸÖ8‚56°ºD&=GcÖƒ5>
-¬.z'[†¬•<×Àz¸‚¬Ï+h{kØÀ:Ê„¿Í‡S°‚¦)X©U«Fe¬¾«9:X×ß¸rÓ‰‹eä–ßÝ3!5¯cs	À‹¬cs	€ÉÂ`²ðÔ]""0ŽÊ€£!T„f­ÌžãÀøÊ[°;‚ÆÛ†qaÜB£ Î0Ž9ŒCãê!­¼˜4­´5I¶¯Ö'UÑj`}XÁ]À
-ÛÛëf°2Ž‚ËÀ
-6+TÝç†ÁêÒÑIuò|Â7°¬wU¢háƒ}‚Çð¶ðÁ(ˆ¬˜‡0`íðÁ¬Ðƒ•/ØÀúÂ`­šDÛÀúŒ|ÿXÇP n/ðôl—È¤çh
-À<€•C’ï`Ï:BÖÜ.¸]‚µe\ëÏ+Ô¯èAD£ëLÛs×®3å®3å®3Uvcð*MQÐQoÖZpÔ,¼§èÊ2îræé±@dGWÓnÏÕ\Dvt5mîjÚÜÕ´•]ÍÑ"²=ˆðè z‹è!‰î‡ÑèšÙæš‚8ƒ(wÍlîšÙº®iíõ‰ád¼*ˆÚRÆ«2øáP r£kæšk6
-b ‘Ë]3—»f®¶kLÆ[GAr÷´7kÕE]x>«Tó>«^”(~”brxùÑóÍ1ÀËçîœÏÝ9_Û“ÅÊ)C}â±Æ£Ãkq¥'?dÈaà5º€¾¹€£ ÎðÊ]@Ÿ»€¾öÛ¹3¼¬FY3ÍZ¥¼¯ãl¬ÑÃ+Œnchnã(ˆ^!wCî6†Ún£·Ê€RÌÙ;^¼bÌàµa]‰ÔËŠŠxQl›¿Ž‚@1Q„D±êÆ¯Øo†d]gÁˆÎ6Dß‘<zîÜK=­¢ÑËK=A^ê	j—zA„=ˆìjû$6mD/WB}qÍúÃ¢Q&Ì>œ‚uæšR«ùFO+ãv¶O¶ä‡Ôªql1®ô¬7zwÀëJÄéPyQh.î\Øà5ÊDXe2wMæÎR«iEœµ’¥cƒ×+[Qf€DqQsçFAœAs…D•Ý9VR¾M£;Û'hj«[µ‡-ZQëÃ«œ¶¡=r
-¯±Tn°TÍ:ðKÕ`^ªóR5X»TMFy'ð
-†@ñ5ZE…GÃk}wîž$ÕÃì8ØƒGw›;7
-b æîæîVwçÎiQrœ êƒW Ø ˆÖ·ˆÊ¸)gØ›chtçZ)”¯£ Î ÊÝ¹¼
-V/…rŠ»>Ù’%Ù@´Ewn}+ê#[é=wîXoôÆò)ØÊ§|1À+/Ÿ‚yù¬^>Qi¹”3ÄUðúàU¼î„WY:-J>
-¼ìèÚæŽ‚àesÐæ. ­íB¿#[^}‚&E}ðJ^O„×±âWN_àåtƒ—Kd"¬r:‡WÌàu’Ú#,/”\*c¼¼–IçÃr0‡×è6¶Ò._GAœá•»yi¬^ÚÅ°r£À«OÕ^·ê[„×úû²tÊûcÁËn£onã(ˆ^>w}î6úÚnã^V^"º¨[u„¯eÒy•%8atCsGAð
-¹Ûès·1Ôv£uôó’…¦Áëò¯Ê=-ƒõX‰ c™leZ¾Ž‚8ƒ(wó2-X½LËyã×'‚‚‹­:ÂAò¯®¸f÷ì²}¬å4c™leZ¾Ž‚@”—iÁ¼LV/ÓrÿràÃØª#¼0ˆÊõÛ"Ò×ŒtsÍFAœ@Ä‡9ˆ2×lZÍ7zN)åµäRYÛã-Æ•ž%{¬¨©wNcij¥]¾Ž‚8Ã+sç(/íBÕK»—vïAeï˜¯¶¢^¤ê&eZ¨•iù:
-b Q^¦…ò2-T½LKÿ7±¢ú¤Nb«Ž°E+juxÝ³+ßÁà£Í1Àt¯Ü„Ú.à¹R§Ç ƒò:¶ê‡·¢®€¨,Ce—øD¾È%2éAä3±æg ò
-Š{’'„¢ Qù®7W2AcÃÃ@Ë’-#+ò±F]Ñé·>ÉzéþN×; r@r`¤\Ûxô©ßÎ 7E¦eñ>™n”áüÒAüÆ‡hxðÚ³¾öb’¦ó^{:“\-:l‡‘‘½Ò‘…GãZ«Ž7?¾²_f98S$À]Û¿ŽtÊU‰‹Ò¹R´¡¼wÖÅ3?r‹èíD&ŸOY¢¸'óòBõ¾f¹°i8î"ƒfrØ<Ý¯£ ~“Ã³q	:öBÒ6k¸H­Âß·‚À‚‹Ñ{VZ´k½/xH5„Œð]²<.õv¬A_˜ÊøìNÆ¬àä.Æm‡ëXµt1j‰r›mnÒRMZ¾ß2ÅÀ2”Cga­·ûðåíÿŠ{Ã_I—o8lí,Z¼à]Ž œÓãO	ÔÓã1n±½°ÅóíÝAàax3ü!aë(¬‰-z
-­s˜€F…ÐÞFø~Wï§‰rheŒž¢¹vs{º{„Ä?4ÃR¨š,Mš.’«: ëQQpÔ "EZk…é>‡rÝâÍ”­œÁÍ‡~ÄO{Ý?
-ân7·ŸƒûŽWþWÁ{éEè‚ö–¬Uˆ|Ÿhjà~¸ÐýÜý~V³U½ûùíÿ?Ò€¿
-endstream
+/Border [ 0 0 0 ]
+/Rect [ 1230 2591 1291 2540 ]
+/Subtype /Link
+/Type /Annot
+>>
 endobj
 38 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137646\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 2671 1291 2620 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+39 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137646\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 2741 1291 2700 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+40 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137646\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 2821 1291 2770 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+41 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137688\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 4341 1311 4290 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+42 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137688\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 4421 1311 4370 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+43 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137688\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 4491 1311 4450 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+44 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137688\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 4561 1311 4520 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+45 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137688\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 4641 1311 4590 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+46 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137688\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 4721 1311 4670 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+47 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137688\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 4791 1311 4750 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+48 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137688\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 4871 1311 4820 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+49 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137688\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 4951 1311 4900 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+50 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137688\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 5021 1311 4980 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+51 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137641\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 5101 1291 5050 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+52 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137650\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 5251 1311 5210 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+53 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137650\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 5321 1311 5280 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+54 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137650\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 5401 1311 5350 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+55 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137650\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 5481 1311 5430 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+56 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137650\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 5551 1311 5510 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+57 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137650\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 5631 1311 5580 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+58 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137650\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 5711 1311 5660 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+59 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137650\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 5781 1311 5740 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+60 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137491\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 5941 1291 5890 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+61 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137491\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 6011 1291 5970 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+62 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137491\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 6081 1291 6040 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+63 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137491\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 6161 1291 6110 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+64 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137491\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 6241 1291 6190 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+65 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137491\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 6311 1291 6270 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+66 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137491\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 6391 1291 6340 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+67 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137491\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 6471 1291 6420 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+68 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137491\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 6541 1291 6500 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+69 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137687\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 6621 1291 6570 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+70 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137687\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 6701 1291 6650 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+71 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137687\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 6771 1291 6730 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+72 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137687\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 6841 1291 6800 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+73 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137687\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 6921 1291 6870 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+74 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137687\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 7001 1291 6950 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+75 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137687\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 7071 1291 7030 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+76 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137687\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 7151 1291 7100 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+77 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137687\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 7231 1291 7180 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+78 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137687\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 7301 1291 7260 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+79 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137690\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 7381 1311 7330 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+80 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137690\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 7461 1311 7410 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+81 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137690\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 7531 1311 7490 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+82 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137690\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 7601 1311 7560 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+83 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137690\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 7681 1311 7630 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+84 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137690\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 7761 1311 7710 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+85 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137690\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 7831 1311 7790 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+86 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137690\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 7911 1311 7860 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+87 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137444\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 9111 1291 9070 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+88 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137444\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 9171 1291 9130 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+89 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137444\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 9231 1291 9190 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+90 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137444\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 9291 1291 9250 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+91 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137801\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 9481 1291 9440 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+92 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137801\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 9541 1291 9500 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+93 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137687\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 9901 1291 9860 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+94 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137491\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 9971 1291 9920 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+95 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137706\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1230 10031 1291 9990 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+96 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137687\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 410 2201 471 2160 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+97 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137687\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 410 2271 471 2230 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+98 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137687\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 410 2351 471 2300 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+99 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137687\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 410 2431 471 2380 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+100 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137646\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 410 2501 471 2460 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+101 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137646\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 410 2581 471 2530 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+102 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137646\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 410 2661 471 2610 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+103 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137646\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 410 2731 471 2690 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+104 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137646\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 410 2811 471 2760 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+105 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137646\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 410 2891 471 2840 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+106 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137646\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 410 2961 471 2920 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+107 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137706\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 410 3651 471 3600 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+108 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137706\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 410 3721 471 3680 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+109 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137706\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 410 3791 471 3750 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+110 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137706\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 410 3871 471 3820 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+111 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137646\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 410 3951 471 3900 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+112 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137646\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 410 4021 471 3980 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+113 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137646\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 410 4101 471 4050 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+114 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137646\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 410 4181 471 4130 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+115 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137706\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 410 6911 471 6860 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+116 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137683\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 410 6991 471 6940 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+117 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137663\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 410 7141 471 7090 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+118 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137646\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 410 7221 471 7170 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+119 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137688\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 390 7521 471 7480 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+120 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137687\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 410 7591 471 7550 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+121 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\057Page\137444\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 1940 11031 2001 10990 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+122 0 obj
+<<
+/Contents (P\137loc\1371B2A \055\055 disassembly\057grbl\056asm\054 lines 3176\0553189\072\012\012  3176\072 loc\1371B2A\072\012  3177\072 \011LDI     R24\054 0x32\012  3178\072 \011MUL     R24\054 R2\012  3179\072 \011MOVW    R30\054 R0\012  3180\072 \011MUL     R24\054 R3\012  3181\072 \011ADD     R31\054 R0\012  3182\072 \011EOR     R1\054 R1\012  3183\072 \011SUBI    R30\054 0x2a\012  3184\072 \011SBCI    R31\054 0xfd\012  3185\072 \011STD     Z\05334\054 R12\012  3186\072 \011STD     Z\05335\054 R13\012  3187\072 \011STD     Z\05336\054 R14\012  3188\072 \011STD     Z\05337\054 R15\012  3189\072 \011RJMP    loc\1371894)
+/Name /Comment
+/Open false
+/Rect [ 1662 11559 1676 11545 ]
+/Subtype /Text
+/Type /Annot
+>>
+endobj
+123 0 obj
+<<
+/Contents (P\137loc\1371B24 \055\055 disassembly\057grbl\056asm\054 lines 3172\0553175\072\012\012  3172\072 loc\1371B24\072\012  3173\072 \011MOV     R12\054 R1\012  3174\072 \011MOV     R13\054 R1\012  3175\072 \011MOVW    R14\054 R12)
+/Name /Comment
+/Open false
+/Rect [ 272 11559 286 11545 ]
+/Subtype /Text
+/Type /Annot
+>>
+endobj
+124 0 obj
+<<
+/Contents (P\137loc\1371A96 \055\055 disassembly\057grbl\056asm\054 lines 3114\0553171\072\012\012  3114\072 loc\1371A96\072\012  3115\072 \011LDD     R24\054 Y\05355\012  3116\072 \011LDD     R25\054 Y\05357\012  3117\072 \011CALL    sub\1371380\012  3118\072 \011LDD     R22\054 Y\05355\012  3119\072 \011LDD     R23\054 Y\05357\012  3120\072 \011LDI     R24\054 0x5a\012  3121\072 \011LDI     R25\054 0x06\012  3122\072 \011CALL    sub\1370640\012  3123\072 \011MOVW    R8\054 R22\012  3124\072 \011MOVW    R10\054 R24\012  3125\072 \011MOVW    R20\054 R14\012  3126\072 \011MOVW    R18\054 R12\012  3127\072 \011LDI     R22\054 0x00\012  3128\072 \011LDI     R23\054 0x00\012  3129\072 \011LDI     R24\054 0x80\012  3130\072 \011LDI     R25\054 0x3f\012  3131\072 \011CALL    sub\1376A86\012  3132\072 \011LDI     R18\054 0x00\012  3133\072 \011LDI     R19\054 0x00\012  3134\072 \011LDI     R20\054 0x00\012  3135\072 \011LDI     R21\054 0x3f\012  3136\072 \011CALL    sub\1377136\012  3137\072 \011CALL    sub\1377274\012  3138\072 \011MOVW    R12\054 R22\012  3139\072 \011MOVW    R14\054 R24\012  3140\072 \011LDS     R18\054 ram\1370677\012  3141\072 \011LDS     R19\054 ram\1370678\012  3142\072 \011LDS     R20\054 ram\1370679\012  3143\072 \011LDS     R21\054 ram\137067A\012  3144\072 \011MOVW    R24\054 R10\012  3145\072 \011MOVW    R22\054 R8\012  3146\072 \011CALL    sub\1377136\012  3147\072 \011MOVW    R20\054 R14\012  3148\072 \011MOVW    R18\054 R12\012  3149\072 \011CALL    sub\1377136\012  3150\072 \011MOVW    R8\054 R22\012  3151\072 \011MOVW    R10\054 R24\012  3152\072 \011MOVW    R20\054 R14\012  3153\072 \011MOVW    R18\054 R12\012  3154\072 \011LDI     R22\054 0x00\012  3155\072 \011LDI     R23\054 0x00\012  3156\072 \011LDI     R24\054 0x80\012  3157\072 \011LDI     R25\054 0x3f\012  3158\072 \011CALL    sub\1376A86\012  3159\072 \011MOVW    R18\054 R22\012  3160\072 \011MOVW    R20\054 R24\012  3161\072 \011MOVW    R24\054 R10\012  3162\072 \011MOVW    R22\054 R8\012  3163\072 \011CALL    sub\1376C86\012  3164\072 \011MOVW    R12\054 R22\012  3165\072 \011MOVW    R14\054 R24\012  3166\072 \011LDI     R18\054 0x00\012  3167\072 \011LDI     R19\054 0x00\012  3168\072 \011MOVW    R20\054 R18\012  3169\072 \011CALL    sub\1376C72\012  3170\072 \011SBRS    R24\054 7\054loc\1371B24\012  3171\072 \011RJMP    loc\1371B2A)
+/Name /Comment
+/Open false
+/Rect [ 672 10289 686 10275 ]
+/Subtype /Text
+/Type /Annot
+>>
+endobj
+125 0 obj
+<<
+/Filter /FlateDecode
+/Length 20668
+>>
+stream
+xœíO¯óÊ‘Þ÷ï§Ðz€Kwõÿ‚ ¾ö8@È"È"¸Îd0¸ÄÉ"_?U-Š,©Ï9Ôí›­ò`l‘z$þX|ººúwÿé/ÿãò¿þïåwøËÿ¾ü2ÿïþòCMÊ«ë.ô?Ýï p.¿üýÇ?.ÿøñçÆÿ¾ý/½ý÷Æ*ðøê×ù$Cÿó+¾Í^Òûÿúã¿þÓåßóŸÿãÇü3ðë·A¹¤âEM!ip>‡¯SÈoÄtù¿¿üûß]þ fòÑ«‹Â£¥Ÿq·ßE7Eþzmã¤“w´`Ò¿ êdŒ¾÷—à}LSPVñý¿âþa
+V…»OñÑùÉàöÝ7ò½Ëï£Ï^öCÒÑÂ¤”ÉŸÍ÷'c&eÓ…}#Q…É{íúûØ^üìõxØ~üìõèù§¬‘âßx·÷öû~Ùˆ7Ìù'~³v>8QfãD™õDAˆ·Ü-Ä>:Qyï'*ï_N”{÷)9Ä(N¸ûF¾·8Qyÿ'ê¶?‡Í/'Š¾qq€NíýèD`'ŠŽžÊ)þw{‹eÊu}'lœ‰ððI¿>ìÏß«ogÈ@Ð‹˜òo,¤w=ÒRª×#½ÆK«»ýóEÀc«ãÃ^v¤ëþ»#½ÛŸÏ³KúÂ¾q¾x¯šx¼Ôgeh˜•µ=ÿÙõ?Œ÷/?þõò/DÎDPðx-"ÞÂõÂÉ›ÞhÀ¿6NÃd4]©*àwMøÝàíKíç¿þøÝŸ(Jpùë¿\àŠñëÿüõïøïJSr´Ãüõo—ÿ€d‡ÿxùë¿ýø=ñºyGçwü*™p÷ŽÉïèÉæýü»ù7.¿ã&·ÞQ¾ü¿ùNØüÕqóoR~çŸÿ:‡þÙûŽu¨Õ¨Œv:ýÞyå^Dl¿…„jVO—uãÆÇ‹±vJ(_§.Ö;áÍ÷þòÃ+mÓàßÿë¨<V}÷ï=$ü‘&¢@Ø7²½ì÷ág¯û!ùd'— æÏfûCDý™`/ì!E2wôëïc{ùÁŽ‡íÿõ;z¶ŸEŠ}ãÝÞå÷ý²ïoÜw¬MiÂˆçïþD­û-$^®QÑ×‡8%¯ñz7’Kžþ;QëÞûµîÏ'
+a^ñl?†8!'@ÿF¶÷ñDÝö?ž¨uÀ“†G öâ4á‡ëÇ5ï-NÔ¼ŸNÔrôl?‹ûÆ»½üD}o:QÖÑQÜñxÉ,ûïŽônˆfä9]JÈUï	5:=á¥zw†ØÞ»3Äöç3¤§<ehë~(TúUÀ¿ñn/;R¶ÿîHÙ~«é&­1?¼°o4ÎÐéÆÄ´î½;Cl¾”nGÏö³H±oü8Þß½ïØèÜäñtÃ%%<hDbrßÉïü~óWÿ¼ù7¨sßÑÁzx¼ˆØ~vÐ÷àÓ„·üŽ¡QÚ˜¼$‚¿ïè¤0Õp1˜ûûê0•Ôæî~„{#&©Æš»o\÷Þ‰Ží‡HIP²^_?{Ý9‰..öø6~§W	søõ÷±½øÙëñ°ýøÙëÑóOY#Å¿‘ï]~ß/ñþÆ}ÿÐ›|×+NÔm?»ÐOE)wwÇà'Šßwø‰â÷
+[˜Tpwûqoò(3î¾qÝûx¢nûOÔº?`Bk­qöbâ¨ÕþáDÝö>ž¨Ûþë‰šžÊ)þ|ïý‰ú Þt¢ðˆ7-üîâLÜöß)ßŸ:9|ÊËg(aBŠ1btñŸ™ËýÝöÞ!¶ÿz†>†RzÃ>%A@*­î¾‘ïåGºî¿;R¶ŸÝØ7²;W¿ïpÅñû;zþ)k¤ø7~ïïÞw42ÐO
+Œº$‹Y!þ#%÷çï;áþ¾óçÏƒOO´d<`0;ÌÕ]ðwÞ®W1Ó_þð_~Àåÿ]ôå?ãÿÿÛå¿!†.ÿ]].Ëÿ ¢pÕåÿüÏ?õw×¿ùêX,Òi‚)¡&Ìz ¹ËWŸýÚoz‹rù~
+¹¹M¹ÙDõÇë;ëŽÞü§Ú|gûãýÖ; 6ßÙ<Ð÷*û–Â4àÓ†Ž‘õož•WÉÐ„2Ô–.)²šD†ýÈÐäœÖ¨gåe4´5e0¯0˜Ay>Ãu"^o¾d­;ÿ7vóoÜ£tŸáì$~$C3Fñ“À>!CK¹’¸£?BU&2[ôÅ†p}ð‘á×4tûßyLý¾%Cçé¬ €\w24±…„ø`ƒ—"ÃŽdèÉ®‰.‚íN†¾É#J G”h“ùþ/ÃásÃH7e›”îð¦¬[È0Ò@œøØ/2ìG†É{”!þ»þhØÆ°ItSÉZ-2ìG† è®‚ûþYyYnèkÊÐG”¡¥zåiX]}?>^†‡=)§ýOÊOå† Éš¶:¼)›š2ŒaòJ{<`MðvÇu'2Üõˆòó324ä_+<CýÉ°êMùæªÂO&—‰{ñÁ’z|D©;Š²È0W©)"ÃždèèQÙì¹G{\TfÂ³t¦Á¼ñeès¡Lì17¬;Šr“¡OTØf£ÈðhmL˜¢Çì+Qjˆwæ÷¨—ÈÐWÍv/6pTªe¨T˜’áa#"Û¿)¶ÇZàíûh*Jksqˆ7…!¶•)Pal=Ieãä2ø©*Añ¡ã¨‘¶~<ñ;gûÓvJ*Fk¦wØ['¤—T…’Rñ(?ï0‹8ìç×IÑÜ,<ÿ*á©SD)½£¶èUùWEJùŽPìè€RJEªo—üë«ü+lþØm×î²yòª¦Àg,}_†W±E¼ïàÇ™¬ÃD2ôÎ&)BG7K|ävÉÒÌ5ysæÂ5ÙÑÓ¬(vþ¶ÏìµœÝ—S÷®ùeÑÊNmizÄT{ò’Wi«î]sÑ–NµåõA‰ØIµõíçF®-C™þ™’øSrËqËì(7mÝ-w¦f‚ŸÒžLå%Úªšy‚3(¼˜œÌü­>h à¤Úúö<ç–'sBïI?Nù$iðbŠ†z9 £#Íå9(ßjý$¹-½i”V^ç¸
+žpeTg~WÝáõŒ+ð€ŒòÒ,ív<³"©í*µíì
+ž‘Tö»\0QªöPaÀM«ô‰²+qsâ·Èp“yÝ¤¾%Ã (‹!î‘%¤æ:xÀ”ˆ9s˜íz*þ<¿¯o°¿ùjj§r6ˆ¶Ã¡ò62ÊÙˆUûÛdøóæ§=3®4åyQ‡þ†Ê«Z4–IO¤—`ðÉp²˜ø9Tþ„¤¶o½O=KƒP`tg%š•kÐ¯t¨|û1`ÛúØ*ßA)v³t4 dM|Æ<;ÑÍ’Z'£QRÎ+BÄQÆl‡7Ë§d¸=âùÙ²Ï†Ïv=:Ô&Ûâ³Q¿ÌÜøü¨œí(²=5ÝïÛ“ú¸¤™"fO:rJI­7ËH¦ˆ²ƒZ·_Ú°ûþæ©›e"ƒÃ'ÝY]Yõ'K7i°Sú„	Ø¤´:Só†1{ˆ0FE9›1¶³Ç€f2ŒŠr6ïw<÷ˆÛËœ¢î“¡¿æmJ"éþ
+ÔÍ_úË}-ÃÆ%‘L†šò<wô¹:§aŠÔ«ú‚G-u’>S+›1gFqZÊ]Ü1_íœ7åE†Ö”!œªéëø2Ì~ž60x)À*Cü‘vŠIInØ“©Žlr{R¥“Ë0Ðà$/c°=É0b¶9Å=©Ò)oÊKaTŒÚGZRrÃßô¤¼-Ãgêóbömì°‡HM†¨'°"0FÝ1§ûxŽÙæÉÖ!¢î“;R¥sË­ZmîLc½ãËÈ°Q{R¥SÞ”—Ü¦Bj+¹aG¹!­ÊŒ44©?ß°‘å†ÊY 'fßÐDè†mž”Ýš'e¥ÍaW2t”zZ7qh.OÊÉQnhìŽéï+Ã—=)'iÁÔÔa›Ú†Ø€ŸšhÁsÔÀŽÂÇ÷•aÛNì\†Ù7ôÆõWèÕ¦´!E*´×ÉInø¾ª´9H4Ü“*S†KnHüŸ¼Ú17þeøªÜðGà3ÊÿâŒ7åÕ7ÄÆ+or;*ÛŽ—áð¾!&J”Æø.ö5(M•^nG¯Èð24äØ@;7ä2ÄÜ0ÐÂQ"ÃždhÉ±¡ÏéM†µ'\Qð€ƒGJÏ—ïä†¯zDå(7ÛŸoXU†ä¼¢¦ÜÐÊ(ÊwdØtÍ²;fã0ìèÄsÆ›òú¤*Pnhí™JÞàI9Rn¨:Sn%ÃH¹aß°/&ÊM¼ì•É0QnvLÌ¶—!dßP™±&C<b¤¡Og2l•áÚ@ÓhžÙ‘*½D†ÍàÓhž:¬ìuÐÕ€¸¤ÌùiÏ«$Õf)<`¯è'E¶7TöótêÌHiH)þD7f»¢.$åÈq;Ò‘³KÊ“)¢[ºø$ ¸)½ÍÊŠxÀÔæ@›£ª•‡_¬ R.åzk×ÝPR‘r)ú¡"©F’ÊþôV)ÒðÆ—(—Š‡UŠŒ/)­(—²½U}´“”Ê¥`G	´Hj§¤4åRQ½‰ 5åRpXÇ7Tö¥loÕÍÖœÀ¦ŠqZQÖœ˜ß©»æhë‘R¡·f³%åhÇÖPì$åi@Fõ6»ªöIŠÖÖžÌQ‹˜¿ƒ¤²/å{«xhH©@…7ÆÉbKÍ$ÉDP;R‹SJŠ¥ç‘L/ëG|çožYŸ|ÈD0½5àj÷Äg(E-ÓER$e0ÀqÚ3qûì’Ê¥ô •]H*ûR.u¶®C»ŸÑ”KéA+:X8	ŒqH©Ø[%B³•¡ñ€)—rN*AKJ_eI^.CKù—î­z¡ÙÊÐ`å_ÎE6‘á‡2¤'SÜÑùì4ô†h(]Éû’a Á"Ø‘öœ]†ÁG3Åk£ˆ_ ÃHLvGªtö›rLÆL!
+“·«aŸš¬f²7½Uc´£¡U€4^¦îö$Cd¾Ø©ÒÙed¾¨Ët‹_ CM†Mèp¹F7e«i¹²BÃÃeÈ¬hk(7ì®o»Jk(7ôR)²¾SyXßÚhaJ©3ó¥]¥5ñCII¥H;IyÊÙŒ|ÀŒIÊ;|'V)ò’
+”ùÑ+E˜¤Bð(©Ã*EÞ@RÙgÓ½-BÙRI¥à¨”~|IÑÇÇÉíH-N.)§h KƒPª™¤À`zw¤'¿ña&¥Ô;ZFŠ¤vJ*{YNu¶|EmJ™0¹hðáSñêkÈz¶O$¥gá”ãj´æ’2d"Ä©ÅÙ%eÉD8®ëõHÊ‘‰ ;R‹SÞø˜¤œ5æÀÖo )O¹Tð-ÑPRžr)íÿu¤´rÊMIku¡‰hE¢Þ–‰­+)­˜) FKkPšRÔ1ûÕRŽKJgIéÙêÉ%e²¤Ü 7¾£Ú pI™,)µ£ä	«PR	ðç:wÑ6KÊ˜3­tÔÍr{m¤m²ÍŸ¶S†–dhcos3ëË0N)"¿µË2s¦"šÃ&ß=që}N†.ËÐÛþ†§Ý`=É­ÌçüÆß|»fŸKÊgIY3´¥Š’By:J zj36ècÀ3O–•o–Qà£ûŽrôsRj‘TÔ>M«8íPR•ÍŠ”%åw,\{NI-7¾D’2ÉµRïðO–FeIÙ±›•3I•%ô |:dIi;´KÏ%YRíàÓ¤t–Ôžlõä’ÒYR¨,‘T#IQ'·)Å+lž\R&K
+]D¯IÙ,)¹ôí$eIR:î˜z4†¤¶Ÿë>e|JR.KÊvX—ÕHR.KÊ§ï'"©}’òYRºÃ6À$å³¤ìaSP‡¯x0$SÝ=_$SÔqÌô¼IEarV~ã3xÀÁÐ[|ÃŽv=§š6ñU…þfsAõ§ÆøLÊ’Ò0º{¾H*eIÙ}ER»$…|$)Õ[s£f’²*KJÇïßéERû$$)zë,ÝNR%¥ë?¾¤t–Ôžlõ”e{Q>æ%‡L’
+1•žwØûjÛÝ[å+k²MìÌqoVÄlM–¡?lÚjÕ£1[›e¡3—¾m–¡=¬_–Èð#:’¡I¡³*‰v2tY†S‘aG2ôY†¡·ö$ídè³ÕŽ¥E†íe²ël¡n—h.Ãà M˜bŸée|FŒµRílÔ¡£WÃzªžùãË0e†ÐÙHE;¦,CuØ‚…"ÃdèT–¡óýÝ”ÛÈÐ)’¡Žö¨Ñ‘áG2„,C3özJ\†eèÍ™ÖÚ_†:ËpOÆ~rê,C{ØáÑeøýD¸É0¦ÍvN.C“e¨õQU,"Ãdh³ÃŽöö'—¡Í2T‡uÊ~$C—eèÌ»Œ¢8G2„2ŠÒ“}–¡ÙÑ çä2ôY†~Ç$‘a{†,C€þ›6£(.øè¨‰·<¢ô$ÃèC ÆßoCÃ˜Œ£ÆßBÃžd˜"Ò0¸ÞFlFC¯€h‡Í÷~ CŸú•ïmÉ×Ú2ŒÞMà;ˆTèõn}à¶%¥~¿ùÎ3V´§¾´“Ù“öœò»JJc¢7ù4ê|Û$e(gSÐ¡Ÿ×ˆRï–“o× õu’Ê½KÌžtää’rÆþÂA{—ô ©ì³ù=©ÅÉo|“ú)íñ·ERû$(—Ò>ôç™5’T \Ê¥Ï#"©}’Š¨¦)Q£˜Þ$ÕèÆ—(—r~Gÿ‘Ô.IE¹ªá]Òó (—Âß9hÓ®$•Ë*Ê¡/I5[Ÿ  åR¶Ã~}‚})ØS¸ú*IµYE%èH”ÒæÝr©×IŠú¢MvOjqrIYÄývVçë$å Óó°'µ8ù/Ï¼eÞ-—z¤²/Õ_O‘v”òTx£öÌPIí“T !ìI-N.©H&‚‰‡­µ9¾¤™jOjqò_Ò%åë7¼¤ðšEJù°cVÄ¹%•5vJ)¹|X’Ê¾”Û¥ÚÜø"øh©ê˜«¨ô )Þ›<tØS·‘¤åR:$ñ¥ZIÊâ¯À—½5¬jwã³”Ki·c…ìá%U·Á@Ì¾j¡³â–v”rT(¬u\ª•¤¼CJÅ=©ÅÉ%åi@†z$ˆ¤I*Ð€ìI-N~ã‹ PR*H.ÕJR‰r©H/{“T#J%*n±qÇ<]‘Ô.I¥Üºö¤ç–TRd"„¸cÎ­HjŸ¤€L»'µ8÷/A2()¿c½4‘Ô>IiÊ¥0³èÏ—j$)C¹”U‡u6_RÙ—
+û£T£Ÿ¥\Ê„øn3d^'©ÜcKiÛ™/U½ö%¼<`Ê¥|Ü1öø>
+—{B†ŸtXxfEàä)ÿ2ºÃv•'jÁ}
+xÀ”y·£¨lt²}2â™éRˆV£:lÛVyVÍMRˆl$ÿj%©Dƒ8zO:rrI%aJfÇüY‘Ô.IÞ¨1§w±?Jµ¹ñáš©m&©lfiÝYõB3J¢ÎÍSÜ±ö¬Hj§¤9nGùöÙ%eÈy€$”j&)k0?ßó~öŸ¥)ÊpØ‚Ño )G¹”í0=o%)G¹TTb"4“T6¦@wV¯^½Í¬OUø6æR!JÓíoÈÐlºô›ïÌÆé^FÊ¿¬îÌ­?ðã©Å±¦¦üKÅ£\úÃ÷mIm^3÷J*Qþz«xhÖ˜ò/uØj¸‡Qj[8›Ó&æ¿Ù))È^Ö·ð”7ËURˆ)¢ÔûM›x¤€FqüŽtäì’Ò4ŠcvŒÇ‹¤vJÊ@À×;R‹“ßøhÎ-JjG/8‘ÔNIe/Ëw¸P]+JYª¢Ññí†š_')ç‰R;R‹³KÊ“ñàÞoVóë$ÈDè±Ô¯Õ/h¨u±Hª•¤"åR±·‚ä†’Š”KéÃÖ$|Ie_Ê_½°H*Q.QL„V’ÒŠr©¸c5 “KJåRöýÚÌ¾NRšr)è­÷BõßmÚ0åRÖE©SM›øj¨æ£qÁgfï€Î^ÖøÉH3¯,ÉÐPE²µGM;•žß‰×7Ø;~óožY´¥µ#…9»mtøsíQf…ÈðC:,2½µÀ­~S^eèAáÏÝÑ[EdøfŸMuXYÑŠ†Á ý©–&F2RÌŽTéœ2T~rTs‚ì£¡öÍ"Ã62|ªÎL'2_üŽTéœ7åU†)C-ŸE†ÉÐ(ÊuÞ°¹ÉÐ å†þ°6t"Ãe¨•ŠS¾Rd•¡¦ÜÐ¶lºÈðCÊõðÕ%Ë#Š1”ÆÃ1C†ªò#Š±”ºÞVigØK¹aBÃ®d˜}ÃîÚêUŸä—–Ó{ Ú36‡)oß”·Ç”Ÿ“a Á<»#U:»iµÖ	Ü™hø2ŒQBo‹2×¾)3FšEZhØ•³oh;¬°iDC«¨hKíh)2l/C<5DÃ©ÒÙedØX%4üM2¬Û¦¬&ÃFíH•N~S¶Ú+E­¿E†=ÉÐPnèG¯°a24”ªSUØ¼³ohLcÊ­nÊNá;éT6o CO¹¡ï­Â¦zW&|,ÑÚi:`Ê:Š†ýYÑÛ¥þÏ5ú²/ø)ÙÎÌ—ê‹­’
+”çépÙÞ@RÙÏs;z5œR‘Šóµ=êÑá$•"R*îHGN.)L¿¢™œJµ’”üÒ;R‹“ÞøÌ@å¶%µ£¥ç™æè~bÃnÞ‡Íïyªw¯Ó”KÅÞªKêSj‘”¦"'§ÆœöÝ…¤°#µ8»¤,£vïBRŽL»#µ8û1åì0þ’ò”K©Þ*8JÊS.e«àxIe_*ìXÛùì’Ê¾”òG5 IÅ,)xŸ\*ÏO=nHû$•Èê4;ZüŸRøëðAûðö )¯²¤:ãk$)¯²¤¼Pª™¤ KjÇ:Íg—dIYÉ¥„SORš$¥wÔŸ]R:KjG—X‘ÔNIåR?½#[=»¤L–”I5“”Í’r­¼ÒPR–$å]˜ºI¹,©Þ4””Ë’òbu6“”Ï’ÚÑ8ç”5îQÃ¤mrtÀYRVVý¦§ÄÍ¿yR†d;ÖÃ9'Ù”§u¤ògê£dØ!Ù¶³~ª^ÝçJPØQk{ÒiqJÑÙb´iŠ;:±O¶£døIS•mÿë9&ì¡³Ç€ú“ÈæŽpªnáãËï<(Ã7èsq“aPY†Òç¢/B–aè,Ïk(CÈ2TgzÜxê,ÃÞÊÊP“Õaeˆ"Ãeh²;\;¡•M–¡v%C›eß¿G]†¹1©Ú±6°Èð2t$Ã7h·²ÈÐeJ»•¾dè³Cge•eè“Ñ'[Iæd²]g2¬?"¢'o§Î2ïVÝû‰¤Ôæ;O­ƒb–ToËqTŸƒ°J*Ñ|N}Øro ©ÜCïXþéä”Šˆó4yuÔ£Ãø’Š*KÊuöÐPR@’r;–µIí”dI™·É¥¢Î’r’K5“”Î’‚þr©V’2YR;:Ô‹¤vJÊ¤ ·QJÊfIí˜-’Ú))›%åGŸ|·JÊ‘¤lz·Éw/””Ë’ê°)T+Iù,©ðn3¥^()Ÿ%¥;+‘l7­%†,)÷n3¥ÔÏOüÍSó	bÈ’Rï#©˜%µc‘ ‘ÔNIE’”ŠUÐ¶ëà>åNaGwv‘Ô>I%üÃ0=zz¾H*)ê†¨œHª™¤ KjGÓ³K
+²¤vÌ‰Ií””&I¡ÞFR:K
+$—ª)©8£3.¯oQ´·+IÕ­±2xAÐÖê3fh%¡ÃÇ×X5^†á‰¹å`æÃ(~Ò¼@Ã>jëaò( g#™zdÃ$>©dQÙ:ÐugHáóor¹6ãûþ“¡ÉgEëÞÚW®8]eh‘-ÆÍåÒ‹?¡HCdaê¬JeˆWFµ›2èÉ%Ì?ÒÅÐ«ÅkÇËð¨›²ŠOÜ”¿½9“¡K!Nš@Ñkæ†€OW!Z/^?9¼	œiR\‡¹áö#Ê·—èb2ôˆmè­#dÌ¾d‚§æ1qGWU‘asÆˆ4›Ÿ"¼æ†	†xÙ™3ÑpøÜ0¥DÍcto`3‚ÒŽºÇ¶˜Èð#ßþƒßâ;›nÒN†HÃ„w·Su«_†Úmoó	èI9T´¯í”€žØë8©°£Kìñ2<ìIy{}áÍ'å§rCÀÿ‚ÉDßYEJå'em&ïRt˜žQV‘2ˆ¿ Ü)C›á`vL‰<á(
+óñqŒ®;wXEð©dø*ß\>+¦·¹µ}ÃU††øïÎÔ·c|¥Ã”¢Ú°á2:úÉ¨x¦F«ãË0âCÏ¤÷¹£&êMìD†mdHki©	K Ï5±FÔä>Ò?¢n¥Æé„IœšLò*Dü¹$IÚ	àúøÞõ?ü³êbÞ«QÃóËë7ü„Š¦ÓéÕåï¸A«]æ_ü¥†(+~¾
+¿>ü¯Âï†­üê‡¸`B…#©²D~]öy{¿o‰ß¿þøùŸª8`ÎBœ@Qå$Zã©Sõº×µ_¯ß»ëš:qåë¡¸®Í“z¸zÿ8¿sçŸ7ÿæO›ïlßzg¶Â>zgóxf+ÌMÊïù;×OýÛns3ì£_í6£óÄ‘Î¹½ó‡ÍlÇmóH!nÆàÛÍ'cb\L‚Åû¨dÆ“}Øw‹^(jãñ2UfÇôF¢@ñ…P„oÚ'¢fPÔÅû¨Ì©b	Eýue(z5éÌ#“·®òäÂ¶P<qó²7›èÛüm]C1lžŸM\>Å?Ž…>·’Ï	øîbBŒsˆKûHÂ9rõ gð¡8¯/Öã+£ª;WqpèÛÿÎ6>z†Þ'Gº™Ù>s¤_>oßz†%°$G|ˆ
+´}tÜ£™•3Ä–.z;%£v,û%°XvËÑ†_¨sî–ôZ`É£BdÔPÀR«–×ØU„¥Ë«’ÛK0Ë˜Råu|ÅcqŸq°yN?q7Ï6üi0Œ²Á-ƒ5QÉÌL%Fc‰ÑÚC5&LÞàoŽù]¹ÊÍ„£‚Ñ]Õj>ÒôXò£¿Ý:çH4¬®ÇHYÏCTˆæ±€w=ÖùÜbW‰Ã£»$z6ø3=†ÇC¢Þ:ÒÑhÍŠDz-HäQÉC6¦@¢Õ¯±«éLâWD0 e`²©ò²rƒ;“ŸŒÛnŽ]æL~‚Ä'àÿ”3éÆ‚%Û:à-°¼JòV%,SËkìú€¦šp0Z
+}êÀr.Û}Ç°|ÕmA›ÁÀø‚€ï>*|¡ Ÿó%øB#/=¹‡°cMxŸT8~ŽÄºsa¾ÝþHôvE"½$ò¨ÿ¼-ˆG÷ˆÄkìZ ÑRÕ·…Ê½8‰‚ÄZ3aÔXH¬p'HáÎCTˆ¡,Ü	eáN¨\¸³"ÑÑ³òªîZ#‚DAb­,1†ÄÈ‰÷QÉü‹%C‰ÄØ
+‰ž†œƒÒg*Â9‚Ä×e‰/D¨LÒ€£òÀ#]à	_Ã|¥Ûg‘h€
+oôupÕ˜ÛFgPüúð?†â7Ãöïã6ÑÆŒEBà¼ë6ê<ïZ¢W‹1DÌu2*}
+xDé¨6/*ªÙ¾T_VÄ|8â¶Áü	âž€ù'3e6?Mo¿³YµøIv¹}¤/°iY²¦¿‡ñ£ {‹K&ª²F5UÇ9d“2t‡M:<¾r1<¬@¶ÈFÙþïƒlä%dC	Ùªø1h“£æ.>f²&Ôí…=úþ‹{»>ÒM“ã“˜¿æf®ë•&Ö30[™éó—Laë0[W€ÙVë“´¥å‘¼ÆX‚£ì×šƒÆç?qÜ¶/ïßÏqÜhå]Ébø²±Æ8—ª³ìRuRHó—|]:[\ªÎ—ª«ZJÃ/U½Á×©nýÑ/Õqú²\õå5»T½´±zŒK¾.½..UÅ¥ê«6²â—ª¥ÇåÜA%ç¼Tê77ë+ñKUº<Æåz]¦òRå¥ZµÿGÒ†­ðÁ_¼3xWõ)TzpÒKõåíÃ›ˆ!°K5ô7¹æ(ñ—|]†P\ªÁ—j¨:½&† 'ÀGbwÁ]tWU•—žïo¤fû‚Üž2|Ê9‚ŸôÌøy6u±ÎÕæ;Ï©‚/„lä.CìÏe8
+²‘»±tbé2Äª.C¤u›Q½˜¹ù@.ƒ·‡­Òp<d·Ûõl»Û#È¾²‰×%©9zŒK&j*kŽRYs”*×á—âo¶øÐ™kŽtŒ2Q¼˜·óÄ ±€YÀÜÌÜLý¹‡™»©tSé¦ªn`ÚOÉG.A‘è’9Ój¶ÇƒyJO”b
+˜Ì¯³UÌûÍæ»¸…qãÌVÞï½`Ÿ<j1ÉÑ:`Þ^õk{b•€YÀüJ0ó‹ó†€ù..™ÂPøÅ
+¿xŽ^ÅéSn²Úi{	¹*ÍY}T7“Ž!»mXôÜåX ûVÕ¬ž0odïâ’‰ª‹zB«‹zÂ9z!S)šK°@Ù¯£7Ø`Û._ÚÌW%“ÈvY£dÈ>Ä%Õ¨²©€ì5zåÂ„§EÇKp4
+œ9Ó²G¯ÂÕ3`ÞžÓ)Ù¯€¹0Gfið—+˜‹æ¶l`k7Xê~ƒ'‹ÁºtTµÄáÙïS«Îu¼¶œ@ö­ kƒ,mdïâ’‰j]YÜ÷ÙkôZX‘JÒ ó¹·…ìW+¨‰Å ív²©u¬¡kÞè²M6]â’‰êŠ†®Ö]çèUƒl„€Ù«ú•—YjáÐ³ÅðÌâš_NPíÒbxêH·QúÄ‘>³Œèh³ó­çž¬ïÏ“=
+˜·¸d:úÒ“u¥'ëëz²+0£"OVÙ$õ¸Ì“s´ÎCÖó:Yß_ìaÀäu²¾¬“õe¬¯['mš‚U.]b®“õIK†¹#ÒhUUn´ºmçèÁz'ÚÀÝÍÐŸ»yw7Cén†ÒÝuÝM<€)âËx‰Fé4¥eÍ½=°¦^·æÞWnã 3r§2ŠSù—LÇX:•±t*ce§r¦%§Ò(sTÅ© S€ù$0ZÑùz•'îT&q*ã’é˜J§2–NeªìT®ÀtŽ2LëjN(À`>›aþ<0yUgê¯ªó0`òªÎTVu¦²ª3Õ­êdÀÌUÚ,	%À<0áåí¯ÛÓ)¶TSÞ`ÞÅ…èˆÀtªXªiŽ^=`:TÚÒ°xò“sá¨
+ÍSó“âm`vÜÍµƒÅM¿æ8XäH\‡HŽÂ"o@âÊ$®l@â*7 ‰ÆO_¥>äãƒ7æ’gñ>~Íçíâð'º¬öŒÅmø}R¼_7ìñÚi`X¤Áâ]\2uÑbÚé¢Åô½XDáR¶¨Ü™*'‹o„Åá¢uâXì¯ÁóaXL‹Eƒg§‹Ïsôêa1Ä))Í%i*Š ÒGT\Ç#]Ç??ÃD#âc\2éLé šÒA4•DçÌ¥ˆ9¡!ÑÒ
+Õ?ßqeð›¿ZÃ`X´¬Ö1oïâ’h‹ZGg‹ZÇ9z-°˜kUò’
+Ï	ß‹Ž;ˆNÄÇ¸dºÒAt¥ƒè*;ˆËxsrä Z¥¥¢QÆ›»o†ÑÆ›w8ˆq¹2°t]é ºÊ"²R l1ƒ¨Ó›`±ÂpÃ6GkIñÉÀÊCHOµ¤lîµóÜuôâ:>Æ%ÓÑ—®£/]G_ÙuÔ"à7¤\·ˆ•¾ê>tv}¤U[R|9½ý«ÇfàA*ã’éÊŠÆPV4†ÊËÌ˜”+ñjÕáÅìsfÌv—È40#[-o0ïâ’é‹åÑ\,–G›£Wq7ÕàÅïõ”NL©uìÀ|¨[ë¸}N?É=7Ï6üi0”ò6NÚXqÉÜ,ÛX¸²…«ÝÆbô¥éi]û3õý”‡ÒíÅ†OcQÚê>ÆåŠÅ¢­®KE[Ý9z±˜h
+ˆEc(Ã„3UN
+ÇÃ¢Þ:ÒÑ°èk«›7‹wq!âÆ#½*ÚêÎÑk0´x‘R¶(³izôïº>ÒÃ‡vF+òÀœÊ¼!À¼‹K¦#N¥‡Â©œ£×`ú!(GNe<Õ¬ìã1²„gVsì˜/*“Òƒ­~è!qøIåäc\®¤+*'=•“sôšx‹¹t’t(ð“qíÇµ[jÁkæ-æÁâ]\2uá-z]x‹sôš`1’·•ôu,v‰ÅÑT _¹bÑˆ·ø—Ì@Sz‹¦ôMeo‘a1‘· Ó‹]bq´ZGo¹ƒhÅA|ŒKf -D[:ˆ¶²ƒ¸bÔµs…Ì¦,v‰ÅÑ&z:¸‹N	â’èŠºEo‹ºÅ9zÕ°˜´™’S@L©n‘_8‹ÇÛltnƒì”£ÊÒx¢>â"Gœ,˜õ—+âŠ³¼+Ìš£×qt(“ñGù„‚¸7BÜh3Ÿ=oá¥UD—Ì³²U„/[EøÚ­"FÍhçq–n}8j"Ÿ î÷6³˜}`mhó†Àï..™t¡hCëCÑ†vŽ^½üÎâ†"»ÀSy~‹ÀOàW	~ƒ-3à#0Ñ†€ì..™Z±hëcÑ8vŽ^“,.PA‹?leçl=/k8ð> {&‹lÝ=¹KÅ¥{ŒË•t¥KK—.V^ÖžÁ/’K§ýQe+?ßšK¿Äkö’Ôì=Æ%“.•5{©¬ÙK•köü~ø”kõ*ðø­±~A1ÿ.oüîâB¤ÃGøUøwsôZÀOùw´¢³ÀOàw\æ7Øl ÌóË¿»¸dÒAáù(<¿9zMà§Éós0xqŠÀ¯ø½OÃþ ‘ÃO<¿Ç¸\IWx~
+ÏoŽ^ÅÊ¼0Eçñ“!Ê‡uuy¶/ïk6b'=O;XßÙž/ÒñòNŸt.Ü>ÒÍwžêEó6k$Í*óò† î..™gº¨Ìº¨Ì›£W/¿‹qJ:ú„ˆË•yÖåì	â†Cœ¬`‡W¬a2åß]\2éL± S0Å‚LsôšÀÏCrSG9{¿7‚ß=Üò†AqÉ¤+„²á@¨Üp€?ÜÒ¯žT8ªÇ³Ào<ømºµÃ=ÜÚÄ'IãråYÑ˜4Ø¢1é½Šù›tDm"â"•­8Ê¿{ÕàÅ3Ý’ŸYÎ\'ËtÅ:Ö~4oüîâ’IçŠö£ÁíGçèµ€ŸQT¶B½¥~¿ãœ½Á
+–ƒçÎžgï1.™t¾tö|éìùÚÎÞ
+? gÏÞSEà×7ü†+X¼f/HÍÞc\2éBY³Êš½P¹fÁ/×ì5ú<]_×ð®`9pÏ/ˆç÷—+éJÏ/”ž_¨ìù5Ù •FøòüüaÝVzî£üÄPÈ—¹ S|Â-`FîFñ	ã’éKŸ0–>a¬ì2`:¥©"FVo`ž˜Ãy‹‰{‹I¼ÅÇ¸d:¦Ò[L¥·˜*{‹˜¹jÐÖ	F€)À?2_åQ±JÃ¼!À¼‹Ñ7UQi8G¯	0ñWG¦,Ž.À<0Gó0#(LPÌ‡¸d:B±èQTÅ¢Gsôš 3Ò¤<âaÖæ-˜âa^¯òÈ)ãrfÑ¨!–båF˜Aä³âa
+0OÌÑ<Ì¨YC×¼!À¼‹K¦£.ºF]4t£×˜@%B ÅÃ`ž˜Ãy˜†5ÍÌ»¸d:š¢	l4EØ9zM€©©¬Èjñ0˜'æp¦å¦ó1.™Ž¶ô0MéaÚÊæÚ[Çò0•ôÖ‘öâGÖ„_àð“šÊÇ¸\áWÔTF[ÔTÎÑk¿\Sàûø	üÄ[ü
+~Ž{‹N¼ÅÇ¸dÒ¹Ò[t¥·è*{‹~ž¼EuX×ŸÀoDŸÐsŸÐ‹Oø—L:_ú„¾ô	}eŸÁ/Ohëº#ðøèùîùñüã’IJÏÏ—ž_hçùÅèaJ>ü~ÇõÓ†ÁúiÇÀkƒÔ >Æå
+¿²1”5ˆ¡öbQxR­î.× êpTIÀïà7â"[,*oâîâ’y‹Å¢b,‹š£Wqã\ DÐD>ÄÙÄUBœVó‘&ÜÝ¯mÉ€È›;DiîPÄ%ó¬lîËæ±vsÌ½Mø8|„qð®ÙŸ îú7nRèyªß¢ NÊVðbMxøåß]\ˆt¸ñ?dÒ#üæè5Ÿ¥²§ïš-ðë~£•­$•8ü¤qìc\®¤+Ç&U4Ž£×~ÎPægŽòï~?zg°²•ÌÙË¿»¸dÒAáì%(œ½9zMàçÉÙ³‡uœø	üÖó3üða
+U?{[ÁÌ¿»¸8$ÝOp3ø®¨»î»ù€·}KüjáOë`&	¥Gü˜|.Œ‘Ù½³=SwŒ`6aºy¤Ç#ó™9ÉŸÜPž˜Çü	2ïÍ×r`\”IlQÉ¼ÍWãT¼MkãT¬:‰MScðZÁEûQˆÉµŒÔ3P|U¹Ší¼k}Û¹gÇPÜFß'mh·ãö|9W$
+yD}víBÃbß5pXh¨ò&Hgjÿ",|#Ž4fB2Ë%=¼	±¯HÓ¥ÈçÈÕÃaB.YëÜÅ)z^ÆGô£&zœòyYÅ'ž—;î†õÉ‘n–<~ò¼üÿ8ô¸[(fácTr…-˜.…{x‹]=ð‹ªDô]<f€“v>U!sJð}bn­t\5ýÔ‘næµÏéSc+q,XjK-°|ˆ
+‘Q—°Ô%,u+XzhŽ¨Ã3ˆ=#D`ù2XÎy÷0°4°ÂÒHõõCTˆŒ
+XUÀÒT­½Ö4ÆL¸$z¤vœ8Œâ0è0nŸÓO¼ÇÍ³£‘aTú0<D%33–%F«vaà•<ŠžÐ!Ø3UòF‡Ãè{Lk¦KÙº‰V:²>D%]»‰ÖH´Uû±"ý”¬é`è9¼$
+D¢Þ:ÒÑèôŠD'kÒ?D…øçtD]Õéµ¦Ak1|(L|m]:S–Ø1(¶Ç¯Gs&?AâðÊ™tƒÁ21XÊÔè‡¨d2¦–±„eÕ‰Ñ¬ØÓGz¤Fá	,«Àò”ó	¿-h3ø¼_ÁçeZôCTrE£/Àç]>_uR4÷-`{*/ñxH•cí*Çí,q ^¹^Ù°ªoYàä!*¹îÛHº@b¨º¼	G¢§aj|†–\PØ%GZø„.å¨V$F%H¼
+ñ/ª‰©@â5v-H³'¥ÅK$ö‰ÄÑšêDöà,+<F%#±|pŽåƒsÝu8cF" QØ#_?ˆQ™¤?FM6) <ák˜¯tû,µÂËØ\!†ëëÎøõÁŒÄoí$.‘¸F%ákŽÄë®»g»ZH4xEÅÉSê™rŽ£—c/òÞÔï7q°=ÚÚ1Þ>é¶ƒ'Žô“Y2›¿@o¿³Y±øIf¹}¤/¬iXºhanU­ñ¾n¼=b×P\ã’hƒu±wñÞ<zµ ø°‰'þ¦ äNj¯á]!ûªF…Ôgn¯þ¹}<ÏäÙ×Aƒ,ôWL~d×¸P9·+ ¶€,T-'ç5²F_áþm »Å—µ5È¾²dusÁ‚ì—Ddµ* ««Î‡}šB0žzrdµ:ªÁÚÛ¬RÐõì¤mün×O>ss0wæÀÁÜ_×ËÃÀ8˜C	f_‚¹jçKsð-qÑ¹õ¥V£û¸æO£³]Âÿ„a!`îÌó8Ò-2¼ö7ŠÌË Û
+æe€msÝ6É†ÉàpÑ¹2wUsð>`>²_MŽ”¶óAÖ*Y«²,d­*!›
+È^£W²&L:zê )LQƒØƒ@ö©1Åb8-d=‡lµ³‡AÖsÈú²Ö•­Z=Ë!3dBÙ7†lÕ.Ù—LO¸BvnttÅ„ôúÅÙ¥Ô
+Ù¥Ô
+Ùº ð.áÂDc{²ocCVª>;ž/T¹óà9ü¤E2Å
+¿XÂ/”ð«Ú$™ÁÏ¨?wØ*F?ß:$6ü¼eðó²&Å?oøySÀÏW]•ˆÃ2üL<j¡ŸÀoýãÀ/(¿ ~,üB9€ãËœkôZÀOgøA”R¿#3¿qº4Íðã+¡¿•ÃàÇVB9°Ê•Pw`%ª@EõŽ&÷ü|
+2sIàW	~ÛGªÇéÓ~E\äÃQ†5x(ÄÅrX#–Ã±ö°F@j.ÆfÄ/:ƒŒ¥íås·çÆâ>E¼ˆ2xÁC±"®¼ˆåàE¬>x.ÆeÄ9wÔªâ‚¸á÷”7NWÍ+ü¼H2xÁC±À/•ƒ©¼HÍ/|†ÏØð{ŸGØ:ÉàÅE+Ö#oü–PÜà‡ðÓªhŠ1G¯ü5ÑÔ!þp+ðë~£^h8üúk<qü‡_ÑxB«¢ñÄ½ŠðKzJÚº‹‰~.>+DŠùª„ßÇÙÓÀZ8äAÜŠqP´pÀC,u[8DÜ‰IJ“›¤kãßvN† ®6âdN]±‰Ã¯¿Þå‡Á/qø½Ë5½Ëçè5€ŸU~àŽZYñp$üz€ßhs2´f=Åó†Ào	Å?]ô×ºè)>G¯ü€à‡~Û9¿à7Ú˜®6|XÃÈ°Å?Sk˜rXÃÔÖ =©`ýÅê¿`ßwNÆv™ÇöÊ‡›ía+·”=<:Ÿ¬YµÛá¹†xðà¡X±Xx˜rÀÃTî´‚¡!^ ÉXtfðÙÔùuÜi»ƒ%žÉ#ý`À´|øÄÊð	ÅL[ŸØrøÄÖî€Ü”Œ
+k30¼«‹ ³o`¾QiùÀŠ•Š‹åÀŠ-VlíEa—<Òe,â¯,
+Ï•GWièø`Œ“ÁŠ˜®Œqå`Œ«½ÀëLOÀT	Ÿc"À˜Ã•îxÖt!o0—P,ÀôEÓí‹¦sôZ 38ƒ¿Ü˜Áç¥0OÌ¯FãfäÀ”<+0‹Ú-æèµ fÌÀ¤Br¦ ³G`¾O}d`mò† s	ÅÌP´}Ð¡hû0G¯0Ó'-äÌ>ùUùÒ8À¤ÿZ€• “…bf,ú\ëPô¹ž£× ˜Ne`|6 ó´À|ŸÞ:Ñs`JolŠ˜Eol‹ÞØsôZ 20|Ž s<`ÂhÕ–‰ú$ôá¡X€™ÊAŸTú¤Úƒ>·jK§30|ÖŽ óuÀ¬Ûªm¸jËÄ‡v’íðP¬X,‡vR9´“Zí8“±¨Òà=|‹}cQª-ÕÅ(6´“7˜K(nÀÄG`UíÌÑkLKÀt1Ê¬æÉ€9Zµ¥Å€	J€ÉB± Š¡£Š¡9z-€é20}ù<Ì>ù6Õ–<¦íðP¬À,†vC;sôZ Óg`Ú ÅCÌ>ù6Õ–F³FyC€¹„b¦.i]4Ò˜£×˜Á§0AL2ŸG€Ù'0ß¦ÚÒþHnä‘œ‡b¦)ÉuùHnš=’ÇèQ‹FÊÓ˜ómª-‰˜2JÎC±³%7¦%Ÿ£× ˜^Ñ2®`ÄÃ`ž˜£U[Ë=L+&ÅL[z˜¶ô0m]3*' ƒ±ÌåéÔáR€Ù˜Ãï“¥0¤!ÛsðsÜtâGòP,ðs¥éJ?ÒÕ^qŸ&?RE/¥æ¿á7\¹?Úø-¡Xàç‹ÕqŒ/VÇ™£×~V:
+‰‰¿#3¿ÑF¢}âð“Þå<+üŠÞåÆ½Ëçèµ€Ÿ3ÞL˜ýIß‘™ßhƒ${~A<?Š~¡ôüBéù…fž_®[4x†~¿æð{Ÿ¢íÈ=¿(žÅ¿Xz~±ôüb3Ï/øä§µ¬~(ð;~ÃÕ&îù%ñüx(ø¥ÒóK¥ç—šy~‰<?£xüŽôüF+uIÜóKâùñP¬ð+=¿Tz~©¶ççñçz/A‘çç’‘_%ø½O“0«˜³—7qK(nˆÃGÄYU8{sôj"ŽDör5ŸFÎ	âFG\ÿÆMê1Öà6?­ê‘‡8`m½ò† n	Å‚8(ÚzY(ÚzÍÑ«ˆ8Èµ€Yœ¦)qÎjYâJW	qR°ŒW¬f½±ó†Ào	Å?]ôÆ¶ºè=G¯ü,$?E¤‚Àï@ø©Áü;«‡Ÿøw<+ü
+ÿÎêÂ¿›£×~¹fÏ&%Í~GÂ/?ühCà·„bŸ	üŒ/àw^øy*[	ÉIÍžÀïHø6UÍZÇàG¿%ü¬+à‡ûáw^øE*[Ò¤@àw¤ç7ØT5ë¸ççÄóã¡XàçJÏÏ•žŸkæù%òü‚µR³'ð;2ólªšuÜósâùñP¬ð+=?Wz~®•çsÍžÁ`
+ü~Íá÷6SÕ¬çžŸÏ‡bŸ/=?_z~¾•ç<?Ÿ´Tó	ü„ßhSÕlàž_Ï‡b_(=¿Pz~¡•çÒiJ´ž²ÀOàwœç7Z©Käž_Ï‡b_,=¿Xz~±¶çw›ÇsŸ·JÚS½3ü¶c-SÕ>C\RqI	âX(Ä¥bi#‹¥æèµÈïœ£üÎz©æÄUBœ”2Ó9üd™"Š~Å2E6ËÍÑk?O“Ø´©æø¿Ñ&±9Åœ½¼!ð[Bqƒn<ÂÏ©ÂÙ›£×~‘œ½˜¬tàø™ùVÐâ€µÍ¿%ü h?ê h?:G¯ü´hT¬ÀOàw ü›Çá40øÑ†Ào	Å?]´uºh?:G¯üP„Éã·9éÀ'ðk¿·©æs:rø‰çÇC±Â¯ðüœ.<¿9z-àäùRÍ'ð;Òól›3Üó3âùñP,ð3¥çgJÏÏ´òüR®æIIæ'ð;0ó­”ÙYîùYñüx(øÙÒó³¥çg[y~x˜ù©ä¥šOàwdæ7X©‹sÜósâùñP,ðs¥ççJÏÏÕõüBŠø¬ \’#ÏÏ*-u~­áó§•+[lƒìEÑy˜ÛkxÀ¶³'å1Ÿ“û„N|BŠ˜¥OèJŸÐÕö	1GøÕ—”k•µÒãù³ÅO–)úÃ‹FˆGË=[À(oü–P,ðóÅFÎÍÑk¿Hß0 R(ð;~Ãe~-m”7~K(ø…bi#Š¥æèµ€_¢)q¨y©ø™ùV¹OÅ'ä¡XàKŸ0–>a¬]xƒ¨\¨“ŒüÚÃï}jcâð“6§<+üŠ6§.mNçè5Ÿ¦ú/½¿C{G«L¬ÍiÞø-¡Xà—Š6§.mNçè5Ÿ1^O	¤ÓŸÀïÀÌo´Ú@Ì&VøåßŠüpã~^žß½&ð³dú9'å1¿#=¿Áš!x`ž_Þø-¡Xà…çç¡ðüæè5_.„$…Ñ¿#{+uñ8üÄóã¡XáWx~
+ÏoŽ^ÅÂè@[~<?Ò¡À¯¿Âèãi¶€¹ýÎ'%ÓÒúâ5só†`q	Å‚E]¸^nà½š­ïÃd•÷ˆÅHn î,6Æâñs?¶·‰ìO&Ø	âðWrÏÏˆçÇC± Î”žŸ)=?SÝó‹€Á—*úY+¥.ã?önƒlsi£OþFŠœ?ƒŸeKåßŠ~¶XÚÈÛbi£9z-à‡	æwÁI©‹Àï@ø6½ÍÓÁ-ðsJàÇB±ÀÏ‹y[,z4G¯	ü4ÍoS^<?ß‘ðK£Á;{Nœ=Š~¥³çJgÏU¯ó[à—ëü‚’Rß‘ðlz›÷¬jÞø-¡Xàç‹¨xÔü|í¨+ü,•º(i€*ð;Ôól†‡¬jÞø-¡XàŠ¨>Pçè5Ÿ§Râù	üŽÌüF+rŽÜó‹âùñP,ð‹¥çJÏ/¶óüà×%'-¿öð{›Æ(f?ñüx(Vø•ž_,=¿ØÎóËÕ|x.~¿ãà7ÜÜÞÄ=¿$žÅ¿Tz~©ôüR;Ï/yÊü¤«‹ÀïPÏo°R— ˜ç—7~K(nðªðü‚*<¿9z5çqàÏõ>^@y~´–°ÀOàW~ï3# söò† n	Å‚8(œ½ 
+goŽ^ƒ¥@kröâŽ 
+âÞii£'&±½l-¸Áæ~ˆ˜²´Å
+Ìbi#äX	ÌºKáùÊ%Ï”Ò¡Là¤F€¹/:_k0÷S³åò† s	ÅL],‡t±Ò½&À´4YÎzq˜'æhÅ6Áp×ÑˆëÈC± Ó”®£)]GS×uäÀÌ•† Ýc˜gæh¥ÙÁ&m0—P,À´EÖ`‹¬sôš 3PŽ™”'À<0G›ÈlâÀ”¶­<+0‹¶­Ám[çèÕôñ“ÕÔŸPG*ê	 ¦ ³0Ÿèi(&^åŽ{˜N<LŠ˜®ô0]éaºÚæ
+ÌD¦‘ž7Ì³s8ÓsÓ‹‡ÉC± Ó—¦/=L_ÛÃ\€irå$^šLæ¹€9œ‡¸‡ÄÃä¡X€J3”f¨ía®ÀÔäa%“˜'æpfàf“‡bféa†ÒÃµ=ÌeÐÇò0½ôã`î‹Î—í%¤¬h/0#÷0£x˜<0céaÆÒÃŒÍê0M®ÃÔ.0˜çæpƒ>‰-q•7˜K(`¦b‰«Š%®æèÕ]ÜÔHLOS#ñb`vÌãgŒoGg{Æ¸”=Ì¨Ø²XyC€¹„âLÜxfTÅ²Xsôš uÄ`JY‘ ódÀmÐ'ªÄ)&Å
+ÌÂÃŒªð0çè5f®Ãt9¦ óTÀÍÃŒÀZñææŠ˜P´âP´â£×˜¯#Ì0A¦F
+0OÌÑ<Ì¨YûÞ¼!À\B± Sí{£.Ú÷ÎÑkL ²"Ðâa
+0÷EgûüÔmïö6‹=DÃ=L#&ÅLSz˜¦ô0M3Ójò0ƒwLæ¹€9ÚÑpÓˆ‡ÉC±³ô0Méašf¦Íu˜VIY‘ ³O`¾Í¢ÑrÓŠ‡ÉC± Ó–¦-=LÛÎÃtäa©‘Ì“SLÇ=L'&ÅLWz˜®ô0]í%Èè[!8¦'SI·¢æÀì¸}{!
+¶Þ‘œOáç¹éÅä¡XàçK?Ò—~¤¯ëGrøåšJŠ¥ÀOàwü†+÷	ŠÁ/(Å¿P,Nv-X¼‡ß5zMà¶Sòâ-
+üŽ„ßh³iBäð“…Æx(VøÅP,46G¯üœ¢é‡:HéŽÀïÈÇÞÑfÆDîùEñüx(øÅÒó‹¥ç«{~À áG³¯§R†3ÈÊÛŸ`oW †/GeÀc/ükž›7~K(ø¥¢ynLEóÜ9zMà§é)[kñü~Âo´„G´À/oü–PÜà‡ðKªh„;G¯	ü,•Ç ~¿á7Xæ—TäðÏ‡b…_áù%Ux~sôšÀÏ‘ç^º€üÚÃïm¦Þ%`ž_Þø-¡Xà…ç— ðüæè5Ÿ'Ï/J7ß‘ðm]Ò¬Î/oü–P,ðÓE_ÒEß½ŠðxRKnp¹ÎÏ:YÎ@àW	~ÛGªÝhˆKq2S˜‡bE\1S8éb¦ð½&ù].TIœ=AÜ‘cºƒ•2'Ãn<ÜòP,ð3åÃ­)nM»‡Û”á¤ Eàw$ü+eÆ`ð³2¦ËC±ÀÏ–cº¶ÓµÍÆt½Êðs?ß‘cºƒ•2'Þï%I¿—¿ñP¬ð+ú½¤²ßKªÜï…Ã2üŒ8{o¿mÄÉcï“ðs¬”9oü–P,ðsE)srE)ó½&ðË¥ÌJš]	ü¤”¹&üø€‡“Š~å€‡+<\íeL×¿ %ŸÀOÆt÷"Îóa/Ã<â|9¬áËaßlXÃÛŒ8iR ˆ“aŠð|X#È°Å¿Pk„rX#´Öp~N
+–~2¬Q~|X#È°Å
+¿rX#”Ã¡ö°††)šDðó~F	ü:lcÿªè<3¼ù7ò@ü)#ðˆ2àÁC±`1–±ðˆµ<¬lÒäù…ŒE,¾sNøûMd¿j¥Ž4ü’bðKJàÇB±À/ýšS,ú5ÏÑ«?…ÒE9aî×ìœ¸=æ„‡ó“†ÛµO órBüD†E/Xd¡X±è,&WbÑ×^ñ-ÑåépoÊX4â
+Ä¢ÎàÆ3´óº%È\cqc&m]¡¹0HÃ|×¿Ð*CSºÁ4ÏÍÑJ­ñ2wÐ”îw±`ÐŒ%4C	Íºý94 i“¸Í³As°†« ÀrhÒ–@sÅ
+M°4ÁÐ¼Æ¯	4u†¦4]hžšƒÕ=>Orhj%Ðä±X¡©U	ÍT@ó¿&Ð4šV )ÐìšoÓÝ/sMº‹ƒ¦/ ©]	ÍfAÁfhê(Ðhv	Í·)2eî‚ŒÝÅb…¦)‚L9dÚ¹M%‹À4û„æÛ,%€—ùÝ@‘ »X0h–A¦2í‚<AŸÑšÍ.¡ù6+ï²wAV‚îb±BÓ–A¶²u‚¢²0i"B3dhzæðsw>àvt®ßã&õx~¤æòs :à tÒÎâ.+  tª  «ÝÐb`¢µ—ñ±E ( <€ã•¹p@iiqÀPÐ— ¬ÝÔb ÍeSŠâ5
+ àpe=Þp zi^q‹€Þ ôº  ¯Þ¾b d z  ðÈGàáF›}º tì¾‹`*K ÖîÙ½Pg Zñ €Gf€ÃM!Ž0H?ï»X¬ ® `° CíŽÞ+ M –µú€íøFEÚñn$Ê È],V Ær$–ƒ ±Ù H´€J ( <€ãÕÆ»A(ƒ w±` ,Ab9Û‚8`Œ²`© ðHp¸Qàt7’dä.+ S9’ÊAT{Ä“ÁâKŸèeÝ>`% ¾OKZ¼0ï†:’uÜÅ‚a®êHåPGª=Ô±,_…$aÎJ·îñ1·ý««®Æ"åÎøƒ©hw`Þ ®±X ˆ[ UuÌñkÀ˜¨€À8ÜX/ o­·€k,V BÑZÿS ê¶Và L€9¨õâô	 Ì G«öˆw ”6	w±` ,Ú$ mæøµ `R€Vœ>à‘àhó=0±á ÔÒòà.+ uÑò tÑò`Ž_E ¼µ@È Ô@`% ¾ÑPÅ1g”`ŽÇbÅœ)ºUƒ.ºUÏñk’çéŒ9%NŸ`îÈ<ïå%-x?~Œ¢e€.å„¯a¾¦í' œ/hC—ô<ry{ýëíµ»¾¦K—¿}îöº+,~–±øÍp~„Å[$þž_#o‹’Þ…»n‹’>Æ®^‡@Zk%¡./Ñ§8iåà¨2çgúæ½£Ÿån/ìþ•½¿£ï°õ7Ÿ w³ gûHõö;jŽ[2ÁÝÅàÄoGÔœ)Çåˆ7ó,ë®¯_Ãëðð:1LI‘‹Ä‚øT">–ˆ¯[à¢ü±A_’2yÕiwT;¯÷˜ ¾6âŸ™1s*õ½sù³õ××¿Î¯õL[}ÿR¯ðÐ2¶Î"q¯Öx5àÕUÇÕµ²`§}¼$ƒ¹}td	x¼Ãƒ÷\ã÷wàëñÇæ×¿Î¯šíï_ß,ŽŒ©ëd‘XÐëJôÚ½OÔtõXžËƒ©ñçÛ	#—.)„4áá˜£ø¼]„½°÷\Å£wì'=Ûx}ýëüú'=ƒB‡‡A¤¦ŠEb¡o,éJú>QOõ)}!†	sÞt	øË'éô
+}…¾ÃÓ÷õs—jèQ<nSqæ«é@ Üoüt-=Bþ>n”á»•=yoEÆ©€ñ3EŸÀßè1Öá@D¬…£ÊûÏ‰›MtÌy>ú›'–Æ:itdˆïœC|:Åúó†ž9ÿ¸‘ÌŠyþÚ0ãYÖËý‹Ä‚üÒx6¥ñ\w­\£óæQÓP"9ÏÞ¶Vî9™&Äïøï2â§ñÏ‰óÌð	V÷ƒ¿6–ÑD&W°H,$¶%‰MIâª+þZOùV©•OaJî°©µçdø¤$>å þCNbÜHs†«^ßÆ•¿½~wÞÞ"A‘S¤wpÍ»î‡×ØU+¹p*ª))i"[Ê·I9³ðöx{Êa?MH]y‹&1w¿f#}FFúX$–ü¶é3åHŸ©Û9y«ñ ”§Aªq3á¨uç$Šðö¤¼=W“Â…·Šó7¬_{÷š1ãúZx{Ä·¶Ì3å`Þ5vÕxëu€I{CcyÎÀdCgWx{2ÞŽÒbiýÀGÒhÃ‡uâ3mÙx™•ñ2‰…ªåx™-ÇËlÝˆ)Ø8AŠžZ¢ª’,V¨z6ªŽßglá-/£Àf!ó×–ŠYc‘Xx[ŽŠÙrTÌVÓ´Xßd‚ÜK®A „·ÂÛñy{ÎQ±ÈGÅh#êumY“Û_“Ÿ£xËšüØ²É-›üØªM~´Ö–Ö/µ˜ßrŒsR… ¼}ÞÎgádÓ1€¹´yãºäÓOôï_÷WyðúiK$(ZöfÁâž4ÇÉ{n‘«EØ!M`4þzÇÁ<¹=BX!ìq„}¦ƒ¥Ì±¨<­Y1g8oÜfÌ[nˆ!ÌC‘i~«i ]WxÛ[MÛµF¯Ú¬9Ð#^ñÊ_BJ¨aŸ‚xBô“}°‘6£<ç)n¤ëèš	pÿz®_0xKýÂ5K¶Ký¾~¬_È»îëXìêaÕÇ4üµe =%«¥@W°z2¬¾ÍP›Q–—€àæ”uyýî`½E"'¬ÿÝÄ‡ë®»‰,vóÕèÜ„ÿ.`’	|’†gÖ7 ë)ÇÔŒÒ¬¸aƒC°®‘XÀêK°†¬¡.XVã—	X¬ïÖûÁ³?_þq“ó——ÔåÏ?þ?â	>
+endstream
+endobj
+126 0 obj
 <<
 /ColorSpace <<
 /CSp /DeviceRGB
 /CSpcmyk /DeviceCMYK
 /CSpg /DeviceGray
-/PCSp 39 0 R
-/PCSpcmyk 40 0 R
-/PCSpg 41 0 R
+/PCSp 127 0 R
+/PCSpcmyk 128 0 R
+/PCSpg 129 0 R
 >>
 /ExtGState <<
-/GSa 42 0 R
+/GSa 130 0 R
 >>
 /Font <<
-/F11 43 0 R
+/F11 131 0 R
 >>
 /Pattern <<
 >>
@@ -566,16 +1598,16 @@ endobj
 >>
 >>
 endobj
-39 0 obj
+127 0 obj
 [ /Pattern /DeviceRGB ]
 endobj
-40 0 obj
+128 0 obj
 [ /Pattern /DeviceCMYK ]
 endobj
-41 0 obj
+129 0 obj
 [ /Pattern /DeviceGray ]
 endobj
-42 0 obj
+130 0 obj
 <<
 /AIS false
 /CA 1
@@ -586,17 +1618,17 @@ endobj
 /ca 1
 >>
 endobj
-43 0 obj
+131 0 obj
 <<
 /BaseFont /ArialMT
-/DescendantFonts [ 44 0 R ]
+/DescendantFonts [ 132 0 R ]
 /Encoding /Identity-H
 /Subtype /Type0
-/ToUnicode 48 0 R
+/ToUnicode 136 0 R
 /Type /Font
 >>
 endobj
-44 0 obj
+132 0 obj
 <<
 /BaseFont /ArialMT
 /CIDSystemInfo <<
@@ -605,136 +1637,291 @@ endobj
 /Supplement 0
 >>
 /CIDToGIDMap /Identity
-/FontDescriptor 45 0 R
+/FontDescriptor 133 0 R
 /Subtype /CIDFontType2
 /Type /Font
-/W [ 0 [ 750 666 555 222 555 500 555 666 555 555 666 555 555 500 555 555 555 666 722 722 555 555 555 555 333 555 833 611 333 555 277 ] ]
+/W [ 0 [ 750 666 555 222 555 500 555 666 555 555 666 555 555 500 555 555 555 666 722 722 555 555 555 555 333 555 833 611 333 500 555 555 277 277 222 500 555 555 ] ]
 >>
 endobj
-45 0 obj
+133 0 obj
 <<
 /Ascent 905.273437
-/CIDSet 46 0 R
+/CIDSet 134 0 R
 /CapHeight 716.308593
 /Descent -211.914062
 /Flags 4
 /FontBBox [ -664.550781 -425.292968 2000 905.273437 ]
-/FontFile2 47 0 R
+/FontFile2 135 0 R
 /FontName /QQAAAA+ArialMT
 /ItalicAngle 0
 /StemV 73.2421875
 /Type /FontDescriptor
 >>
 endobj
-46 0 obj
+134 0 obj
 <<
 /Filter /FlateDecode
-/Length 12
+/Length 13
 >>
 stream
-xœûÿÿÿ? 	ùü
+xœûÿÿÿÿ? óù
 endstream
 endobj
-47 0 obj
+135 0 obj
 <<
 /Filter /FlateDecode
-/Length1 8220
-/Length 4451
+/Length1 8924
+/Length 5005
 >>
 stream
-xœíW{\SWž?çÞ<PI1Á*ÊE •ðIxËû%ð’*’@HB<*Zˆˆh[Ûjí_ÖÚj_b[©:~ÜÙél§NÝ¶;í¶3c3;ûi÷3ÓÝ­$ìïœÜ vÚ~f>ûos?÷Þï9çwïùß9A!‚v"¡Ú†”ôˆô-nè™„»£Û6l?èÎü…þÞb2M+*µ…½}t„´ Bá!ÐŽ·ôy†&þ)´Úë¡=bstRÃUÐ~Ú}†!'ŠC¥ÐþÚœÝÐgzúªàQ„–Â÷’eˆeÇñ}HˆB„Uá•7{™™;B„Ì‘€!?ÁGhíÜ4TZÁôºb nnVøŽ¿«Äùø…„çææÈ…¯kH€¬.ˆVŒP¬$V’ C³{e¶@ˆn"Np!‡/}Â´E#¤’ÄÊdQä‰Eð	4µu†B®ÇÅg’î¿TU™¼ã!ÿÏýãxÛ+›j•)Õé{üû…3˜KSµÝe»¼söc1./ÝÙV\ ÷>ö[þ?îYu¬4FpÖoÝ½G{à¡ë,±­’ì™Î|]^•Ì}&Pò‘Å"¡Õ¨À)é21¸·F!\%S¥k5ZpL}%?¿úþä¼|ïàÄGã—Z[Æ÷nnÁ¸eóÞñ–V&ËïÀ‡îó½å,(¼÷ÿg£Ùl¾öF·c£	ü¨ûŒýØ[þDd€*Øƒ5bQ”(J¦³lîó«†žytgeyÝç}Ü³+ò«oÂ¸¡~´§¼ïz©Û¦ŸÛµ«° ¹õäÊ­ÆÐùÎ¯;:qa‰ýßþ›Â+(f(NFÅj°§U17§­½Gû©Á¶yù1Ï”™ˆ™óÁ¬¶[bŽPVá86–Œe	,£ºÆ´|ð´ïN½‡¿<V»*p‰/ûK˜ÍøÈËC ¯sŸ
-î›kQ6ðª•â!Ì2·:#@w”L$CÄ– 'œçeùyõyI‰+WbÍ–vÛ‹;vŒîþÇCCùyyùƒwŸ:o³3¿¨×»‡[ZqSÃö‘úZÜq·6Ë
-7ØzûC—7ghFGßýpÿ8®Öº×ÿ_þOŸ8ÓÜÜ±•U?rW6t>:ÙÜŠqk3ÉÒê¹ORð{"ëE,—+ÖÂøù‘Š¨Ÿ"˜3&ÐƒEÄÿô@òÆÁÔ±7/Üéíi>’šŽÚ·X.ìÜ³óº-£ºãããŸŸsöù2q’¢¼ìJC}]Ý¶»›á=#Ø10ø›®ÔÔÑ±kƒ6à3ãüäëO:g?ÜÒØ´.ù®¶G[››[!‡ÌÍ	>‡ùYŽQf`5Eó– š¿b‘ÇRÒÕ${å
-ºÌèhù•v„‘?i6æd©TÝ{+Êðºõ…íüà¼]™•Š¼&¾ hÊÿo¸o«59yU4^»®²ú€ÿ<¬ÁuÊ¶­Æöú•bkû=–æÖÔÔå+0[/‘©TºÊL­4ûK}m8rU´&£¼.?gÅr’‰¹PÄÀnB	ÒX9x‚n1'VYæÝ‡K žÕ29›ðþF}µnÛ]¾tÇö‘kïlÛŸPßø“ÓÊ”UçÏœìèÀ…—¹gceMÍDä[v›wà\«¾iKûcûSÒSa^W€å`l1
-£uJ¡Hã$¬3G|£ÌÔW¯NûÕ¸ýqöÅÙªÇý§ó¯|Þ0÷)û<¬Ø<>I9à	…K›ÈêtZÌÈòfo”L0?'"¤ö†––Œäæâùá«Õ:EŽÉJªªøeÇÖädÉs¡Y9–íj%KY‰‹tUë×e¨»Œ#¿´Ùq^toV–*­4/.Jž&/,¨)ËÏIZ%ÏËï^^—¢Ä‰IÚ¸èU‘KšcÖämhÛ\»i]2nj$•*ÎG9©º±jºÆÈ¥†"¸Œ.h±¶_oßÔ OZºdze¦¶®®¼,&O?:—©Þ”áaû.JLZ›XY¶ŸÉºù>°:«<X]†âimQI4Ú ²¨ºPX~kùIÆÉg¦]ÏZ›³´±1xß¾W_ía°Zx ©×7x›„3¾¿ÂŠ¤²J£ÉíÿÏÂÇñ‘×'1¶˜ß|»«Ël!™Ôë4Vø±;_]è¬ÐDŠŒ•Æ²Ô²b°^_•êªm»7oÆ-šËÊg1ïù^ªÝsøÊè(vüóÏvìÄ;#&JËq§á±GZ[Àƒ|óå9ÿ@Þ;ööÏî»€q¿,Ÿ†Lúb^B×4–¿Oâg³ëfÿ…Îœ÷o8ç;Ò¦¹O„ÂwPR°Þ‹(ûòÛ*>Í~ZôaB€,ÁôëùS'nüéÁ#Õ5P—NŸüéoŽÉyMeè<ü”Ó¥LÁ8Síq=Öïd˜´/FvàÎŽ—^úÕ§Ïnnqöÿ<ùDUe]Ýøþû/OL––âö­t÷›n¯#á¼@üN¿U0¥"”Š¥á8þß§ßmuçd)yùåU&Ë¨ÿyœuCÝ Ô…ºÞÚsþ_gÒ«»Ž{ãÌ®]ú¦”t¨ çW®ôºÏÜØ¾míj¨Sõü.°¥ ²ffA%å= 9©F"E·V¡DÊRF4·zpO¿Zƒ=î×®x½8CÓ·¯¼lïØ»d{ÄU¸¤¸·»¤—š-Å%ÙX_Qq]¯ÇÍ»wÖëÙ•‰ºx±½ÏÑÂ¼Q—˜lèõž»îùÉ¡Î¬·tt•·ùÚt°<êwíjjÔëa0ë2áù'ðž‰ãÅÔÀ^<8>±Q³ô[X°mx¿àëó“ý÷ÿøg/½î«?ßøíð¯&$ÀDRÎpÖ‰LÊÌŸ6˜ ’ˆ@"7j2z-§Z[r²ccq†ÚÚ{òúðá²ÍmkÒë›¶o¯ÜÂ¼ƒÙ“SÍ+ÓZÚîÙýžß7u²±ùá—ð”ÿÈÀÐÐ¶`ëÐ ¶ŽAMs7 Š+dÏÔ²à©K$ÖJAFp	ó3°™È3F²·i:fc¥mGks]ýˆªzÙKÜ°‰—X­eå‘Ó±^ï3C&£6«TÆÝøÀä¿¾+kÏòcÅ%Ê{Fêj1Ž<Îäænï*,ÀEE£Ü´©K¥ni5¶×Ô(Wom?teïL1x»÷*=›‘3›”VY1­¯"©dïé<MÆ±öü¢¢\ejš@~Ê™Ÿ}F[Ö	—ï:0^	'»hø:Á©6g8X®ª‹†<ˆ@˜R8òEÅÉY~a,°›kjÛÒóÜ–v¿&'«"ÃöžïÌÉ~.*SkéžØ×¤ORH….Ž»¼JÖù†C™²|E¦ÆÚ]_'Æ{šÖÄ5éÇj
-Šeaáw&Ä/éë…mÔ¹ÜY^*OÀ1\jzeÊà7‹JrµøÃ¤•’HiBâ@j*NY¿)oÔ¼}‰äÑúy>h±¬'Iœ$°%‘í'Ð”©dß©4}}¯WWÅmsª©ñŽ¸C™’×_Y5;¾Q·¡(z•@þPMª§¥7Ï4·^ô)˜)[ªru4Æ•ÕùŽ2/åæ&&Uëî÷½~ÀÁ^¨%‹VÀ'Ùfo0Ïù6‘ê—}Þg&â—™¦œºÉª)d’ðË/ò±°Ÿ@,+øXø\£qÐ
-$§žŸö~ÐQW¬.ž–Ê24—ëõùÑg×Äk³ªU#>73Ö—©}¤²êMßeÐ?÷%³VxÝ	3%¢[V§VI´t³‘BÆD¬ÐMi4²(<:záâEµ,iÕ©.F•öÓ5‰Å6ÿÁIßºäÐpŒù‹÷‰ÃÕÚ—æþ…ü¹ûæüïÉ¡Êc$šï„oÄùþT,žüúÙ¯ï%PM1"èêÑ” îwø*Ú#èGÅøÛï„ú9¼õpWƒÌƒðÎ†;
-ÆóàMdÇÈ8Œ^Ef¸Aªƒ»ƒÿNÏœ¥r•¢³ û;ô´ÈwŒ–ìHŠÊ‘u ‡Ñ¯Ðq(ŠW˜(FÏô3×˜96—fïc¯–
-<‚¿*…:á‹Â¯EKEÑ¢r‘‹FƒJÈÜ¢ý«_6óc„øñúd©äbÚ"˜ÿ³h+ÚÍcÈ|Äc!ìà±…ã‹Ñ–ñ8¥â·y¼M0A[aÌSÌÄ¼ojav¡•Çí<fQŠÐËcÈüˆÇB´Tx–Ç"™Çb´EøCÐrQ4¡RQÐVnƒf,`ÁV¨ø-Š…€#ÄïS,¢ý XLû¿¢8„àÅä_yOˆŒÇÀaÈN‡!<Cæ1pòÃEˆÇÀá¢Õ<­ç1p¸è‡‹ƒ¶€ÃÅ')^Lü«¢x	ñ-¬‰âPÚo¦8œbÅÄ·°G¾#l’âeTæ8ÅRªç)Še´†â;é·W)^Ie®S¼ŠÊüžâŠ¿ 8žÊÏR¼–àðÅ'S¼œàê¸œbj+<àÐ@>Å4–ð*tq(¥Â¥¤Gd‚·9nFNÚS-`ò4@¿•J(a¤ÙàâP=ôuÃ÷ä¦-¼M = O#H¶Â·6:Ö¼€Ð÷M[Ù$¹oÈf£&ªÓÍÛç4§ÂÞÇÁ?DôvÁ¨ÆÈ“èú®/•ÿÐ9°°Ð+Ç ·‡Æn=}Ô›^è#vþ~ÞˆV;Õø®ZVh¦8Ô È@[ËvèM¡8ªÛB#á V0c§~Y©´òïöä¯åôó¨„JR_»¡]±š)Çd4™ÎŽuò±ÔÐô¹rÃîÍ¡MÔ’‹ŽX)‡ðôÒˆ³ÁÁdÁ9-µÒh8Êí0¼½4æÀL}õÐ><´ßIíÏ3ÅA‹úäá9²S.mÕä¤Öû(çAÖ;©ŽàŒØø8íó^¾úáZ ë¤9g»¨ ƒÔoÂÈ·ÇhÙ.°æ¥ŒéŠú&äE‰ Ÿo’¼ßß®Ûþÿˆý–vãüÜ»h~ç2˜=ßÁÂÜ¾Ý¯œsD"	Äâ¡ö‚yIôb5BÏ ÜAWÝ÷e‚á¶Y7ñ+å›ë…°ê9/ý’x;0ŸÍ=DÒß—CÊ³\zjª†Ó[LœÎawx†&®Øár:\ÕaWr…6Woí¶xÜ\½Émr˜ŒÊB—Õ`«7u{mWð«lÚÉñ½ÙM&—¾çÔpÎçuÖ.—Ãí0{’¨ÔÂAeúíÓé
-¬nÎÀy\£©Ïàêåæïô³Ú9Œ5Ú­“‘kð<&øØnLq¸8Œ¸¸.‡×îqYMnåw)™ïÓ“G‰Ë0hµwsµf³µËÄ%sõŽN°Rcí²8l÷zn“ÔuY\ƒÁk7B\ZVfz«ÃËõ†9¯ÛAf‡ÝÃyœÑêvÚ` œâœ.+tvÁˆ	Þ7ç4¹ú¬âzç0Ä6íD.Úët9ŒÞ.‰vÐŽ,° o«½Ëæ5ÂœpA'vÛ0—hMâL} {´ý{­Sq#‰Þer“(	=·ØæuåÐˆ­`Åcê#\º¬`Õè´Ûãí$¡ÃtÌÏ‹Ãëqz=œÑ4@h‹Éæ¼!%Ô`]Ûºj`Uã0ÈÚÈÛÏi•Žv²ÉŠ3²°Ï³¯²¯Á}‰aÏýp*øáTðÃ©à‡SÁ§‚¿ýTp[í½…4g¾mìãÛäl gaU¦uù;tÚ@fxa[°Z&Ø((äÁ3ë6vÐû]Zjà9@Y¬u~Ÿb[Rë\|1|†oÅÿP:
+xœíXy\SW¾?çÞ,ˆ¢DLâ‚r#€Ê’°Ë&²„MªHB!,,­""µÕV­Nq«­µÕÖVºÙú´~|ý´3µNiëŒ}íÌ³ë›÷iç3Ó÷ZIx¿srAôµý¼ù¼ËýÜ{çœßý-ßßrN@!€6#¡²Ê¸ÄàÄõ.˜»±ÅÖkî¸ô·Y@ÿBsº,&ƒÑ´°p	BÁF˜ÓZ`" õÁøQGXÚÝ='ÌÎ‡ñ%?bs4Šo®þ7„$µ0.m7ôt ehŒŸ„1g7´›ž¾,€o%oÁ=±ì~	Q€ðP^ä³W‘™™ dfŠù|‚–M\B=¹ eÜH_’Ë¡,ÄMŒß÷•cµ8?Ÿ…ðÄÄB¥ðU¢	CœÂÞŠRH’Hx`XçØKãYBtq0žA‡áK¯ð<šƒBRK2™œ\"±>¡N«IR)UÊpÅa&zÏ+E…1Ë1îêñ½íÂ}¯®-‹+NÜæÛ)<¹uý=¶×6oÃÞÓ,Æ«6×çfÉ‚À¼O}VÁ°ïk‚=«QHÃ§|Ö­[Áq´:ÐÎÝjÉ¶1áùòÁª¼‰/*A&’ B!Á:­Œ’ÎƒYáKUÊyr™:Q§Õa*˜Ë;1tùúÈ®ŒLO÷ð'CÃ¯ÔÕm_W‹qíºíCµuLV>Ð…w?è}×Ý•ýÀn<û·F³Ù|õÍ#ÆFØQ6ñûWÐ·ì‘O*IZu" !=KÅ"¹H.ÓZ6ý¹%]=Ï\Ä))×ðiG;÷ìÂÌì?ë«1®¬h-ÈÇÛå/µX@Uàé-[²³jêŽ.jÕiMïÐØ„³³ˆï/Ì-á%y§—€R±ôéÔÌ­±lk[åÎŽx· oeFfØ3ùfc#b&¼Õ:@KŒf#ŽÕ8œU°!
+–`À2ê«Lí§½¿:öþö`bq"Á¿æËcÖáý/÷Ü¿p­šø\° t.C©€«Næ÷‡\eÞoM’n¹L<	8†ZJ€œè8#ËÌhªÈÊˆŽZ´k×7Ø^Ü´i`ë¿îîéÊÌÈÈì¾÷Ø›ùM…ÞÕ[[‡«+7öW”áÊà{uÉX™½ÒÖÖ9k~M’v`àÃwáâ’Ýøþæûü‰“55XÍ¡{ê±¡éÑ‘š:ŒëjH–O|&‚ÝK©±R©ZJ ãã#Q;E3Æ?ƒEÄþDò†CèØ[çxZköÇ'â¬†õ–s›7áÔŒËÀ§»ÀøðÐ—§;Ú½É8ZU©²¢¼¼ïÞªjAåìÖ~ìèêþSs|üÀàÕá®î•+ñÉÇq?~ò'Mã¯¯ª^sOý‘u55uÃû'&_B|æ£(”ì¯&ùdÞŠæ¯X¤Â
+
+º†d¯REËŒÆ@ÇWÚ~Fù¤Ù˜–¢V·l_—¯ÈÊnhÚå{glI.TEâ¥Y9£¾?âöÖ˜˜Å¡xÙòÂâ]¾3PƒËcë7**Õª÷Yjêâãç/Äl…D¦V—&ë¤!Ø·Ê[C‡j“
+Ê3ÓÎ'™˜=@èF")U(Át9±jeÞ|¸âq“V¹ï¬Ò—ôm+)Å¯ÌÝØõý¾¾ˆÈŠª×ÇÆ->s&ëhc#Îv;Í­k
+KK‡CÞµÛ<]§ëôÕëÛ—q]šƒ±@Dû”C†KX	fö{˜Ñ‡._óipÃãì‹ãEûŽ1fŸ·l^9ñ9ûTlŸÇ¤ð€Â¥Kògu"mf¤|'³W.LÅD¤‚Ô^ùüœU¹ýýéé8I¹÷rq‰*+ÂR¢‹V_iÜ#9;+%Í²1Iƒå²¸E8§¤hÅò$M³±ÿŠÍŽ3BÛRRÔ	«2ÂåÊeDvVi~fZô¹4""#³e~y\,ŽŠÖ…‡.™Y¶4ceýº²µËcpué|Ðq>(I×Uhh‘KMpï\0bWn¼Ö°¶R=gæØ¢d]yyA~X({t,"<Y³6ÉÍìõž»¿'*zYTaþN&åÖu@uª<P‡"hoQK´:?2y0-–¯cdsrÌùœ¡®&E§Ã;v\¸ÐÊ`~oWu®¨ôtWUÏ{ÿ±«¢ó&—ï?Þ‡ãý«F0¶˜ßy¯¹Ùl!™Tuª>AôNušH!
+©‚¥¦ŠUA½V]–Û¶®[‡«jwÕä¨Níf>ò¾T¶mï¥ìºÿïomÚŒ7¯*ÀM†ÇÕÕ‚™2æÛÓ¾®z¼}ð½·<‡qgh>™ôø<“ÖTÁßÇã‡Ùåã¿g„çÏøVžönÓÄgÂ.áû(z²ß‹(úÊ;:>Í~Úô!  –`ìÌÑ#7ÿúðþâRèKÇþúOû÷§]Tšö>ÕáŒÃ8Yãv>ÖÙÁ0	ßôoÂM/½ô»›OŸZWÛÑùvÌ‘¢Âòò¡{^Yµ
+7l »ïÄ„pX‚Â©Ý‰·†¿UD’V1­5Æß?ýa+-E¥ÊÈ,(2Y|Ïá”=•åÝÐÖ”´•öýFx>±¸ùÀÁ7OnÙ¢¯ŽK„pfÑÂnëäÍ}Ë–@Ÿªàw%(‘­$3Ó:)oÉI "º]])KÑÞžÁ­-v».^òxp’¶}GAþöÁÉöˆ‹V7á¼Ü¶–¼œ»ÊlÉÍKÅÊˆÕ«¯éõ¸ªfëæ
+=»(ªd´·;:˜×”DÅš†.Ü·yË}¯ïnjÄzKNNNVcs^nNn½·¾dõj(ÏÊŠ-[ª«ôzˆ£¢.žDÁop² ëY‘8ÜßLì÷¯ÑÎy…ÍÎêëÝ)øáÌÈ¾ÿúoßø+×O÷÷›üõ€„#•ÿœ—¿NdRfê´Áøû¹J›Ôf9ÖUW›–ªPà$µíèµÞ½çÉ6×W­×WoÜX¸žy³GGkª0ŽM¨­¿oëG>ïèÑªšG^Â£¾ý]===Ø‚­=]Ø:^TOÜ/.‘=ÃßË&O]"±Îß
+’&Kh2?ý›‰Ì1’½Õcak
+m›êjÊ+úÕÅóæÎtÁ&š›gµæ„Œ)<žgzLF]V«[W¯Æ»FþðTÖ¶ùsó •·õ——ar˜IOßØœ…sr¸1S³ZS[gl(-]²¡a÷¥íƒb°v;$îez6#g6)í²bÚ_ERÉöãÚ¤ƒ™99é±ñ	å±ŽÈˆÔ“*Ø²Ž8½× ñB8Ù…Â×	Nµ‘<Â“íÚ¡²¨«“pS
+G>y¸’åcž%¸ØtSýúÖ³ëpÄÒ´”ÕI¶,¸ghsZfèYy²ÎÒ2¼£Z­’Ì˜þÚbYÓ›ŽØ¸ù“µÖ–Šre(ÞV½4¼Z?Xš¥RÍš½ 2bf{l£ó;
+V)#qŸX×ýÍ­œ¼tþ8z‘$DÕãV¬Íè&=oB"%x´b
+Úlýõ$	—ø·$²ýøþ¶"•ì8– ¯hó”qß­®:‡ƒçÆÆetÁŽo,Y™ºX ÜW‹kÎ×Ô½àU1£¶øØ%¡?æ=À<ß“ž]\²ÇûØ¿5Û¡—Ì˜ÞŸdoŒßdÎz×’î—zÆk&gã—™V¦œºIÕd3Ñøå^ +QpB¿»œ/Õ,
+WÀ2kÕ
+isÂ]ã+cÞ×=møë½l€ho·wCßŒ_AT×@T— ‹H›:AK‚ýÙ*™'VðiJŠ»á|LWÏË_íÞyã÷;vàñ/ëj›
+ò½×™ò ÝC+«qµüDÝºwcž¹ïá={}?HÂÎÞ³k’ð¾íOcØ˜@s¶o-ûhŽ@IÉå2~ëÔÐ½oè2¹F-¹}Fœwg?3?Øåî_•» ¨ûÙ?Ba&ë¬-»_í{'¨ÛíG/º»UVlê'«¶·G¯¯]X^“˜P¯;;‚~|`ë}pØ?°y¼õûKZ:ìíìò«~ûëæfCÁ4bâ[f™ð Z ù.Ñ^'	‹tô¨#"Û¤Œ	^X2ªÕÊäx`àÜ/àù¼èÅÇŽH¸0uÂcLóÛ|÷x*‰™5cU¸v09‰6HÓ(ý­A¬${–”H~þÈ“›Õ]|Ï¢”E8¾r…=4ÒÙÚ·bùÜÑ@¼4¼±idÜLv¡!03þ
+“ŒPKY82	¾¾rå–T „S†_ˆˆýrz­c5Iq¨pV…çàßÁO‹Y¼\yîß¼ëÆõTß—Lö}_Ÿ£¾å›å}ÕùÖûë…ý"¶¯¾ŸÑZ¡»œ’VÇqÏÆò2¨ÜÀ1©,IûZ…^ <ðìÒ]J±ºßëbÛ“µpV),zÇûø°~c*@*9{£Në”4TvZìIî8‘RTh²´h“pjš£óÞúüÕ±’ÊŠîrð©r¹kê|Vá…áòè¨ü‚M[œØ²Ž"ÊÈ4ï-öÄ»†&³ño›áGd«ü<Çþ»éJÐ©†9éÿ ÿp¸û~¯)!n‰¦&áq¦¯åŠG~xö‡{E‘TÒô?¥¦„z4*èœø¾Œ¶	:Q® ¡2xßê'¼ðÖÃ]<Ã;n9¬gÀ›ð’uX;*¼ŒÌpƒTw#ÿž9Eù
+E§€÷/è	gÁ÷J2w£CápK@÷ ÌÏáe‚mRT€ô¨=‚~‡¾Æ³`c{•‘3z¦“¹ÊL°él/û ô”9·àaÁÂXa‰ðEá¢9¢PQ²È#º,úV,/—Š{Å¯ò*QéMüèî¿Tæ_â×[é“¥œtDhú—›§Y´måið|ÂÓB8ý|ÅÓ"4ð´Ç2ž@ñø=žž†™I]AÌSÌð”maOCˆ„VžfXhçiÅ	=<- ž<-Ds„§xZü/ó´­^äé 4_ÊÓ3Ð*Ñ¤® \%êÉXÀ‚®Yâw)-:X|Ò":ÿ¥Åtþ;J:@Diò_¥Ö O†›y0æiÀ0àž¾ãiÀpâiÀpÆžg¬àiÀpÆg<NêR:ØTDé™Ä¶ jJÏ¢ófJÏ¦´“ÒÁÄ¶ M”znÐ¥çQžÃ”–R9OQZFçÏSzýö2¥Qžk”^LyþÒa”þ†Ò”œÒË=;Ò1”žOè jÿl%¥©®Ù‰„žåŸÏ¤4õev:…8”ˆâáÒ¥Gd‚w	r ;ÜnÔ‹:èL.Œœ@“§æ­”#V²‘.UÀ\|ïF.:2ÁÛÜ]ð4g6ÐVøÖF×Z(ÌÝ­+u'wo*ª¦2]¼~i@r<œÝ8è²%0Û«Xw 3HŒž&ë§¾Œÿ{¦ñ• 
+Ó-°Rp»©ïFÓN­iƒ9¢çŸÇHµS‰þïª`d…AŠC•@èÈ¯Ù³qTGe[¨'øê dìÔ.+åŽý§-ùß|ú)*rvS[[`\¾š)Æd5†FÇšx_JéŠfH¬\púäÐZªÉIW¬ÃJxz¨Gþhpø‘ˆê¨7Å¶Þš?~Œü10S[ÝtÎO#ï úz§â`ÆImróÙ)–þ±Jê ÚÛ)æ“¨7Q“±ñ~Ú§¬ð1i‡soÍ9#XÜLuøñè¦vD~Üÿ˜ð6ƒ6EÄH+ên$È6JE4¼I6ñvÿ¸lûÿÃ÷ÛÒS±wÒüšŒådöü˜ÓsûN»Ò¦Åˆxâ÷ÅMõMæ%‘ï÷Õ3ÝÔs­ºŸËÃQ7ñ•rw½TÝÀç¡_k»¦²Ù/‡pÚ€ãçr(ö—¯åôWâ°;Ü½&.×áìp8n«ÃËeÛl\…µÅâvq&—ÉÙe2Æf;­[…©Åc38'¿J¥“?›Zmrºà{N¿S¹¨k³Óár˜ÝÑ”kúblb+ÑûX]œs;FS»ÁÙÆ9Ì?igµsnX«²[Ý&#Wé6¸Mð±ÝçprXqrÍÝí´š\±?%djNOyNC·ÕÞÂ•™ÍÖfÃU8š@K©µÙâ°\+¸µ×l5p•Ýnp	)É‰u×nèå<.X˜v7çvpF««Ã`×á´Âd3¬˜àmpq&g»ÕMLoê¥ŽØ@§ˆ€"ÃIg;œ£§ÙM¼í¶€!Ó4ÀÛjo¶yŒnÒ‡ÝÖËEY£9S{ÈžÆmÿYí”ÝH¼wš\ÄKÏm~´yYiÔ£(+hq›Ú	–N+h5:ºí6‡Áx'¿ëŽ©¸8<î›3šºÌÀc1Ù:îD(z°ƒÖ¶VT5‚¬m…¼ý’vùÉ5ÿC*‘Tœ‘=Ä>Ç^`/Âý
+{ž=ýË©à—SÁ/§‚_N¿œ
+þï§‚;zïmÚ@sæÇÖ>½ƒÏr¦weÚ—B¦xz§K	‚5‚A<SîÐ`¹?%¥ž]E­[ðY|ŒE4¶¤×9ù>bø	?Jÿ·™Ø£
 endstream
 endobj
-48 0 obj
+136 0 obj
 <<
 /Filter /FlateDecode
-/Length 301
+/Length 316
 >>
 stream
-xœ]’Mk„0†ïþŠ9n‹ëw"w<ôƒÚžJšŒ¨IˆÙƒÿ¾1c·øðfæ„Ãº96RXŸb-Z„ägu1¡ÇQÈ Šf7å¿lêt:s»Ì§F
-ÊÂœ­Y`wÏU7>ŽFÈvouët{Ñú'”PUÀqp…:ýØM¡·íîâÂ.{çùÉx]4BìuDaŠã¬;†¦“#åÁ­
-Ê³[U€’ÿ‹Çäê‡¿é¿á#¯¢SïŽ³³G^6•x$äH	É!§Ã˜Ô†Ô£ _‘Q•-F*Ý@))’[BA '%[²çt{~$Ý“ÊO”éŠ}¬ùnÁÚ£u”×°‹1®÷~Þ¾ék»…Äë/¡•^]~LÏŸ"
+xœ]RËjÃ0¼û+ö˜‚?[0†4àCÔí©ôàHë`¨e!;ÿ}eš>ö0šÝeWá¾:Tª›(|6ƒ¨y¢¶SÒð8\Œ`:ñ¹SÁ6"Ù‰É3÷}£ƒÐšëyœ¸¯T;PQPøbÅq23­vr8ñ…OF²éÔ™VoûÚòú¢õ'÷¬&ÚPY’äÖ&zhôcÓ3…Î¶®¤Õ»i^[ÏOÄë¬™"Ç·hF’GÝ6:sPlì)©8ÚS¬ä?=‚ëÔþÿîrëX”–ôn1…˜d{€g±ƒŽß2\F`9|yŠ,^K< $!¾ä ´û,°g¨žàCõ,ßAóõ%Gê‘ºÎQ(»³…>–I~Ïlê²ûëÆÄÅ»,÷@Ü––ýtŠ¯oHzq¹ïná¨ê
 endstream
 endobj
-49 0 obj
+137 0 obj
 <<
 /Author ()
-/CreationDate (D\07220261231022111\05508\04700\047)
+/CreationDate (D\07220270101124644\05508\04700\047)
 /Creator ()
-/ModDate (D\07220261231022111\05508\04700\047)
+/ModDate (D\07220270101124644\05508\04700\047)
 /Producer (\376\377\000Q\000t\000 \0006\000\056\0001\0001\000\056\0001)
 /Title ()
 /Trapped /False
 >>
 endobj
+138 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+>>
+endobj
+139 0 obj
+<<
+/Length 39
+>>
+stream
+q 1.000000 0 0 1.000000 0.000 0.000 cm
+
+endstream
+endobj
+140 0 obj
+<<
+/Length 318
+>>
+stream
+
+Q
+q 0 0 0 rg BT /KdsBar 58.21 Tf 10.00 11615.93 Td (Full data flow:  ) Tj ET 0 0 0.8 rg BT /KdsBar 58.21 Tf 401.45 11615.93 Td (How to navigate) Tj ET 0 0 0 rg BT /KdsBar 58.21 Tf 818.81 11615.93 Td (   |   ) Tj ET 0 0 0.8 rg BT /KdsBar 58.21 Tf 931.03 11615.93 Td (Compressed data flow version of this page) Tj ET Q
+
+endstream
+endobj
+141 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 401.45 11601.37 818.81 11674.13 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\056html\043navigate)
+>>
+>>
+endobj
+142 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 931.03 11601.37 2031 11674.13 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/URI (https\072\057\057knowledgediscoverysystem\056github\056io\057Knowledge\055Discovery\055System\057grbl\055binary\055to\055dfd\057pdf\055compressed\057Page\137443\056pdf)
+>>
+>>
+endobj
 xref
-0 50
+0 143
 0000000000 65535 f 
 0000000015 00000 n 
 0000000093 00000 n 
 0000001439 00000 n 
 0000001460 00000 n 
 0000001559 00000 n 
-0000001710 00000 n 
-0000001936 00000 n 
-0000002119 00000 n 
-0000002302 00000 n 
-0000002485 00000 n 
-0000002669 00000 n 
-0000002853 00000 n 
-0000003037 00000 n 
-0000003223 00000 n 
-0000003409 00000 n 
-0000003595 00000 n 
-0000003781 00000 n 
-0000003967 00000 n 
-0000004153 00000 n 
-0000004339 00000 n 
-0000004525 00000 n 
-0000004711 00000 n 
-0000004897 00000 n 
-0000005083 00000 n 
-0000005265 00000 n 
-0000005447 00000 n 
-0000005629 00000 n 
-0000005813 00000 n 
-0000005997 00000 n 
-0000006181 00000 n 
-0000006365 00000 n 
-0000006549 00000 n 
-0000006733 00000 n 
-0000006919 00000 n 
-0000007659 00000 n 
-0000008002 00000 n 
-0000010474 00000 n 
-0000019051 00000 n 
-0000019273 00000 n 
-0000019313 00000 n 
-0000019354 00000 n 
-0000019395 00000 n 
-0000019488 00000 n 
-0000019625 00000 n 
-0000019958 00000 n 
-0000020219 00000 n 
-0000020303 00000 n 
-0000024842 00000 n 
-0000025216 00000 n 
+0000002822 00000 n 
+0000003689 00000 n 
+0000003960 00000 n 
+0000004232 00000 n 
+0000004505 00000 n 
+0000004779 00000 n 
+0000005053 00000 n 
+0000005327 00000 n 
+0000005601 00000 n 
+0000005875 00000 n 
+0000006149 00000 n 
+0000006423 00000 n 
+0000006697 00000 n 
+0000006971 00000 n 
+0000007245 00000 n 
+0000007519 00000 n 
+0000007793 00000 n 
+0000008069 00000 n 
+0000008345 00000 n 
+0000008621 00000 n 
+0000008897 00000 n 
+0000009173 00000 n 
+0000009449 00000 n 
+0000009725 00000 n 
+0000010001 00000 n 
+0000010277 00000 n 
+0000010553 00000 n 
+0000010829 00000 n 
+0000011105 00000 n 
+0000011381 00000 n 
+0000011657 00000 n 
+0000011933 00000 n 
+0000012209 00000 n 
+0000012485 00000 n 
+0000012761 00000 n 
+0000013037 00000 n 
+0000013313 00000 n 
+0000013589 00000 n 
+0000013865 00000 n 
+0000014141 00000 n 
+0000014417 00000 n 
+0000014693 00000 n 
+0000014969 00000 n 
+0000015245 00000 n 
+0000015521 00000 n 
+0000015797 00000 n 
+0000016073 00000 n 
+0000016349 00000 n 
+0000016625 00000 n 
+0000016901 00000 n 
+0000017177 00000 n 
+0000017453 00000 n 
+0000017729 00000 n 
+0000018005 00000 n 
+0000018281 00000 n 
+0000018557 00000 n 
+0000018833 00000 n 
+0000019109 00000 n 
+0000019385 00000 n 
+0000019661 00000 n 
+0000019937 00000 n 
+0000020213 00000 n 
+0000020489 00000 n 
+0000020765 00000 n 
+0000021041 00000 n 
+0000021317 00000 n 
+0000021593 00000 n 
+0000021869 00000 n 
+0000022145 00000 n 
+0000022421 00000 n 
+0000022697 00000 n 
+0000022973 00000 n 
+0000023249 00000 n 
+0000023525 00000 n 
+0000023801 00000 n 
+0000024077 00000 n 
+0000024353 00000 n 
+0000024629 00000 n 
+0000024905 00000 n 
+0000025181 00000 n 
+0000025457 00000 n 
+0000025733 00000 n 
+0000026009 00000 n 
+0000026285 00000 n 
+0000026561 00000 n 
+0000026837 00000 n 
+0000027113 00000 n 
+0000027389 00000 n 
+0000027665 00000 n 
+0000027941 00000 n 
+0000028218 00000 n 
+0000028492 00000 n 
+0000028766 00000 n 
+0000029040 00000 n 
+0000029314 00000 n 
+0000029589 00000 n 
+0000029864 00000 n 
+0000030139 00000 n 
+0000030414 00000 n 
+0000030689 00000 n 
+0000030964 00000 n 
+0000031239 00000 n 
+0000031514 00000 n 
+0000031789 00000 n 
+0000032064 00000 n 
+0000032339 00000 n 
+0000032614 00000 n 
+0000032889 00000 n 
+0000033164 00000 n 
+0000033439 00000 n 
+0000033714 00000 n 
+0000033989 00000 n 
+0000034264 00000 n 
+0000034539 00000 n 
+0000034814 00000 n 
+0000035089 00000 n 
+0000035368 00000 n 
+0000036111 00000 n 
+0000036457 00000 n 
+0000038930 00000 n 
+0000059674 00000 n 
+0000059902 00000 n 
+0000059943 00000 n 
+0000059985 00000 n 
+0000060027 00000 n 
+0000060121 00000 n 
+0000060261 00000 n 
+0000060624 00000 n 
+0000060888 00000 n 
+0000060974 00000 n 
+0000066068 00000 n 
+0000066458 00000 n 
+0000066701 00000 n 
+0000066800 00000 n 
+0000066891 00000 n 
+0000067262 00000 n 
+0000067542 00000 n 
 trailer
 <<
-/Size 50
+/Size 143
 /Root 1 0 R
-/Info 49 0 R
-/ID [ <35653131336339362d383662302d346235312d626638332d333937363134306334386539> <83864f430f782fbedbd84a519e7ca363> ]
+/Info 137 0 R
+/ID [ <38343036666265362d376533362d343035622d393461652d336435636539616561626366> <1839b66a4800a7dd7355abe1f52a984f> ]
 >>
 startxref
-25458
+67843
 %%EOF

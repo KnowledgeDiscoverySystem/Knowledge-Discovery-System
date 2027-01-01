@@ -31,3 +31,9 @@ Each page carries internal navigation links to related pages, generated as part 
 ```
 https://github.com/KnowledgeDiscoverySystem/Knowledge-Discovery-System/blob/main/CPP%20Case%20Model%20example/Page_1.pdf
 ```
+
+## Viewing
+
+- **Online:** open [Page 1](https://knowledgediscoverysystem.github.io/Knowledge-Discovery-System/CPP%20Case%20Model%20example/Page_1.pdf) and click through in your browser.
+- **Offline:** download [cpp-case-model.zip](https://github.com/KnowledgeDiscoverySystem/Knowledge-Discovery-System/releases/latest/download/cpp-case-model.zip), unzip it, and open `Page_1.pdf` in Adobe Acrobat Reader. The PDFs stored in this repository use web links.
+- [How to navigate](https://knowledgediscoverysystem.github.io/Knowledge-Discovery-System/cpp-case-model-vendoradmin.html#navigate)
